@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://devmohamedali.github.io/sitemap.xml
+Sitemap: https://devmohamedali.github.io/libya/sitemap.xml
