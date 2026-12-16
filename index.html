@@ -40,14 +40,16 @@ h1,h2,h3{font-weight:800;line-height:1;letter-spacing:-.03em;text-wrap:balance}
 button{font:inherit;color:inherit;cursor:pointer}
 button:disabled{cursor:not-allowed}
 .top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.6rem 2rem;padding:1.3rem var(--edge)}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);padding-block:.8rem;box-shadow:0 1px 0 var(--line)}html{scroll-padding-top:5rem}
+.top .call{background:var(--acc);color:var(--accink);font-weight:700;text-decoration:none;padding:.45rem .95rem;border-radius:.5rem}.top .call:hover{background:var(--ink)}
 .top b{font-weight:700;font-size:1.2rem}.nm{font:600 1.1rem PlexAr,sans-serif;margin-inline-start:.6rem;color:var(--soft)}
-.top nav a{padding:.4rem 0}.top nav{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem}
+.top nav a{padding:.4rem 0}.top nav{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem 1.4rem}
 
 .hero{padding:clamp(1.5rem,3.5vw,3rem) var(--edge) clamp(3rem,6vw,5rem)}
 .say-hi{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2rem clamp(2rem,6vw,6rem);align-items:center}
 h1{font-size:clamp(2.6rem,5.6vw,5.6rem);max-width:11em}
 .say-hi p{font-size:clamp(1.1rem,1.6vw,1.35rem);max-width:39rem;margin-top:1.4rem}
-.wall .wide{margin:2rem var(--edge) 0}.wide img,.wide video{width:100%;height:auto;max-height:82vh;object-fit:cover;object-position:50% 12%;background:#0c1838;display:block;border-radius:.8rem}
+.wall .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin:2rem var(--edge) 0}.wide img,.wide video{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:50% 12%;background:#0c1838;display:block;border-radius:.8rem}
 .say-hi img{width:clamp(9rem,33vw,30rem);height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;border-radius:.8rem;display:block}
 .go{display:flex;flex-wrap:wrap;gap:1rem 1.8rem;align-items:center}
 .go .main{background:var(--acc);color:var(--accink);font-weight:700;text-decoration:none;padding:.85rem 1.4rem;border-radius:.6rem}.go .main:hover{background:var(--ink)}
@@ -102,7 +104,7 @@ figure{margin:0}figcaption{margin-top:.6rem;font-size:.95rem;color:var(--soft)}
 .past figure{margin-top:2rem}.past figure img,.life img{width:100%;height:auto;display:block;border-radius:.8rem}
 .now{color:var(--soft)}.say-hi p.now{font-size:1.05rem}.say-hi p.now,.say-hi p.ar{margin-top:.9rem;text-wrap:balance}.lang{font-weight:700}.lang[lang=ar]{font:600 1.05rem PlexAr,sans-serif}
 figcaption b,.strip b,#cap b{display:block;color:var(--ink);font-weight:700;font-size:1.05rem;margin-bottom:.15rem}
-#cap{max-width:42rem}.sea figcaption{padding:0 var(--edge)}
+#cap{max-width:42rem}.sea figcaption{padding:0 var(--edge)}.sea img{max-height:62vh;object-fit:cover}
 #ask{margin-top:2.4rem;max-width:52rem;display:grid;gap:1.1rem}#ask[hidden],#ask .trap{display:none}
 #ask label{display:block;font-weight:700}#ask label span{font:600 1rem PlexAr,sans-serif;margin-inline-start:.4em}
 .f2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
@@ -118,11 +120,11 @@ figcaption b,.strip b,#cap b{display:block;color:var(--ink);font-weight:700;font
 .ver>div{background:var(--panel);padding:clamp(1.4rem,3vw,2.6rem)}.ver>div+div{background:var(--foot);color:var(--footink)}
 .ver h3{font-size:clamp(1.5rem,2.4vw,2.1rem);margin-bottom:1rem}.ver p{font-size:1.1rem;max-width:34rem}.ver p+p{margin-top:.9rem}
 .wall{padding-bottom:clamp(3.5rem,8vw,7rem)}.wall>h2,.bar{padding:0 var(--edge)}
-.set{margin-top:clamp(2.4rem,4.5vw,3.8rem)}
+.set{margin-top:clamp(2rem,3.4vw,2.8rem)}
 .bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1.1rem}.bar h3{font-size:clamp(1.45rem,2.4vw,2.1rem)}.bar small{font-weight:400;font-size:.62em;letter-spacing:0;color:var(--soft);margin-inline-start:.4em;white-space:nowrap}
 .mv:not(:has(button:enabled)){visibility:hidden}.mv{display:flex;gap:.5rem;flex:none}.mv button,dialog button{width:2.8rem;height:2.8rem;border-radius:50%;border:0;background:var(--key);display:grid;place-items:center}.mv button:not(:disabled):hover,dialog button:hover{background:var(--acc);color:var(--accink)}.mv button:disabled{opacity:.35}
 .mv svg,dialog svg{width:1.3rem;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-.strip{--h:clamp(18rem,27vw,24rem);display:flex;gap:1rem;overflow-x:auto;padding:.3rem var(--edge) .9rem;scroll-padding:0 var(--edge);scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.strip{--h:clamp(17rem,20vw,19rem);display:flex;gap:1rem;overflow-x:auto;padding:.3rem var(--edge) .9rem;scroll-padding:0 var(--edge);scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
 .strip a{flex:none;width:calc(var(--h)*var(--r));max-width:84vw;scroll-snap-align:start;text-decoration:none;cursor:zoom-in}
 .strip img{display:block;width:100%;height:var(--h);object-fit:cover;border-radius:.8rem}.strip a:hover img{outline:3px solid var(--acc);outline-offset:-3px}
 .strip span{display:block;margin-top:.7rem;font-size:1rem;line-height:1.45;color:var(--soft);max-width:26rem}
@@ -138,9 +140,9 @@ footer :focus-visible{outline-color:var(--footink)}
 footer>p{margin-top:1.2rem;max-width:38rem;font-size:1.1rem}
 .ar{font-family:PlexAr,sans-serif;line-height:1.8;text-align:start}
 .reach{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(2rem,6vw,6rem);margin-top:2.5rem}
-.reach div{display:flex;align-items:center;gap:1rem;border-top:1px solid color-mix(in srgb,var(--footink) 35%,transparent);padding:1.1rem 0}
-.reach dt{width:6.2rem;flex:none}.reach dd{margin:0;flex:1;min-width:0;font-size:clamp(1.05rem,1.7vw,1.4rem);font-weight:700;overflow-wrap:anywhere}
-.copy,.save{background:none;border:1.5px solid currentColor;border-radius:.5rem;padding:.3rem .8rem;font-weight:600}
+.reach div{display:flex;align-items:center;gap:1rem;border-top:1px solid color-mix(in srgb,var(--footink) 35%,transparent);padding:.55rem 0}
+.reach dt{width:6.2rem;flex:none}.reach dd a{display:inline-block;padding:.5rem 0}.reach dd{margin:0;flex:1;min-width:0;font-size:clamp(1.05rem,1.7vw,1.4rem);font-weight:700;overflow-wrap:anywhere}
+.copy{min-height:2.5rem}.go a,.life p a{display:inline-block;padding-block:.45rem}.copy,.save{background:none;border:1.5px solid currentColor;border-radius:.5rem;padding:.3rem .8rem;font-weight:600}
 .copy:hover,.save:hover{background:var(--footink);color:var(--foot)}
 .save{display:inline-block;margin-top:2rem;padding:.8rem 1.3rem;text-decoration:none;font-weight:700}
 
@@ -163,10 +165,11 @@ pre{margin-top:1.2rem;background:var(--accink);border-radius:.8rem;padding:1.1re
 @media (max-width:900px){.one{grid-template-columns:minmax(0,1fr)}.kit{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:560px){.kit{grid-template-columns:minmax(0,1fr);gap:1.8rem}.kit p{gap:.8rem 1.2rem}.say-hi .marks{order:-1;margin-top:1.2rem;gap:.8rem 1rem}pre{font-size:.8rem}.one text{font-size:20px}.one .lbl{font-size:18px}.pick span{padding:.6rem .9rem}}
 /*end*/
 @media (max-width:900px){.shop,.prod,.past,.two,.reach,.life,.ver{grid-template-columns:minmax(0,1fr)}.what{columns:1}.prod{align-items:start}.slip{min-height:0}}
-@media (max-width:560px){.say-hi{grid-template-columns:minmax(0,1fr);gap:1.4rem}.say-hi img{grid-row:1;width:100%;aspect-ratio:1/1;object-position:50% 8%}.say-hi>div{display:flex;flex-direction:column}.say-hi .go{order:-1}.say-hi h1{order:-2}h1{font-size:2.4rem}.xs{display:none}.top nav a{padding:.5rem 0}.f2{grid-template-columns:minmax(0,1fr)}dialog img{max-height:62dvh}.till{grid-template-columns:minmax(0,1fr)}.top nav{gap:.3rem .95rem;font-size:1rem}.mv{display:none}.past li{grid-template-columns:1fr;gap:0}.reach div{flex-wrap:wrap;gap:.1rem 1rem}.reach dd{font-size:clamp(.88rem,4vw,1.05rem)}.reach dt{width:100%}}
+@media (max-width:560px){html{scroll-padding-top:4.5rem}.top{top:-2.6rem;gap:.45rem}.top .call{padding:.4rem .7rem}.say-hi{grid-template-columns:minmax(0,1fr);gap:1.4rem}.say-hi img{grid-row:1;width:100%;aspect-ratio:1/1;object-position:50% 8%}.say-hi>div{display:flex;flex-direction:column}.say-hi .go{order:-1}.say-hi h1{order:-2}h1{font-size:2.4rem}.xs{display:none}.top nav a{padding:.5rem 0}.f2{grid-template-columns:minmax(0,1fr)}dialog img{max-height:62dvh}.till{grid-template-columns:minmax(0,1fr)}.top nav{gap:.3rem .95rem;font-size:1rem}.mv{display:none}.past li{grid-template-columns:1fr;gap:0}.reach div{flex-wrap:wrap;gap:.1rem 1rem}.reach dd{font-size:clamp(.88rem,4vw,1.05rem)}.reach dt{width:100%}}
+@media (max-width:700px){.wall .duo{grid-template-columns:minmax(0,1fr)}}@media (max-width:900px){.nm{display:none}}@media (min-width:561px) and (max-width:900px){.top nav{gap:.3rem 1rem}:lang(en) .top a[href="#photos"]{display:none}}@media (max-width:360px){.top nav a[href="#photos"]{display:none}.top nav{gap:.3rem .8rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 </style></head><body>
-<div class="top"><b>Mohammed Abuhsan <span class="nm" lang="ar" dir="rtl">محمد أبوحصان</span></b><nav aria-label="Main"><a href="#code">Code</a><a href="#odoo">Odoo</a><a class="xs" href="#work">Products</a><a class="xs" href="#past">Experience</a><a href="#photos">Photos</a><a href="#contact">Contact</a><a class="lang" href="ar/" lang="ar" hreflang="ar" data-lang="ar">العربية</a></nav></div>
+<div class="top"><b>Mohammed Abuhsan <span class="nm" lang="ar" dir="rtl">محمد أبوحصان</span></b><nav aria-label="Main"><a href="#code">Code</a><a href="#odoo">Odoo</a><a class="xs" href="#work">Products</a><a class="xs" href="#past">Experience</a><a href="#photos">Photos</a><a class="call" href="#contact">Contact</a><a class="lang" href="ar/" lang="ar" hreflang="ar" data-lang="ar">العربية</a></nav></div>
 <header class="hero">
 <div class="say-hi"><div><h1>Online stores, payments and Odoo that keep working.</h1>
 <p>I am <b>Mohammed Abuhsan</b>, a full-stack developer and IT manager in Tripoli, Libya. The internet drops here and payments need checking, so I build for that from the first day.</p>
@@ -263,8 +266,8 @@ orderRouter.post(<i>'/orders'</i>, limit,
 <li><span>Since 2017</span><div><b>Freelance full-stack developer</b><br>Stores, tills and internal systems, next to the jobs above.</div></li>
 <li><span>2016 to 2018</span><div><b>Spare parts shop manager</b><br>I ran a shop before I built systems for shops.</div></li></ul></section>
 <section class="wall" id="photos"><h2>Where the work happened</h2>
-<figure class="wide"><img src="img/launch-2022.webp" width="1600" height="900" alt="Mohammed Abuhsan at a table at the launch event, arms folded" loading="lazy"><figcaption><b>Launch day, 2022</b> The Interior Mobile app and the members' services portal go public. I did a large part of the work on both.</figcaption></figure>
-<figure class="wide"><video src="media/roof-2022.mp4" poster="img/roof-2022.webp" width="1280" height="720" preload="none" controls muted loop playsinline aria-label="Drone view: Mohammed Abuhsan on a mast, fixing an antenna, with the towers of Tripoli behind"></video><figcaption><b>On the mast, June 2022</b> Some systems need code. Some need somebody to climb and fix the antenna.</figcaption></figure>
+<div class="duo"><figure class="wide"><img src="img/launch-2022.webp" width="1600" height="900" alt="Mohammed Abuhsan at a table at the launch event, arms folded" loading="lazy"><figcaption><b>Launch day, 2022</b> The Interior Mobile app and the members' services portal go public. I did a large part of the work on both.</figcaption></figure>
+<figure class="wide"><video src="media/roof-2022.mp4" poster="img/roof-2022.webp" width="1280" height="720" preload="none" controls muted loop playsinline aria-label="Drone view: Mohammed Abuhsan on a mast, fixing an antenna, with the towers of Tripoli behind"></video><figcaption><b>On the mast, June 2022</b> Some systems need code. Some need somebody to climb and fix the antenna.</figcaption></figure></div>
 <div class="set"><div class="bar"><h3>At work</h3><div class="mv"><button data-d="-1" aria-label="Earlier photos in At work"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button><button data-d="1" aria-label="More photos in At work"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
 <div class="strip" tabindex="0" role="group" aria-label="At work"><a href="img/moi-desk-2022.webp" style="--r:1.777"><img src="img/moi-desk-2022.webp" width="1500" height="844" alt="Mohammed Abuhsan at his desk in the vest of the ministry information centre" loading="lazy"><span><b>The information centre, 2022</b>Five years on systems inside private networks. I can show you the desk, not the screen.</span></a><a href="img/hall-2022.webp" style="--r:0.644"><img src="img/hall-2022.webp" width="760" height="1180" alt="Mohammed Abuhsan standing in a hotel hall before the launch event" loading="lazy"><span><b>Before the guests, 2022</b>The hall on launch day, while it was still quiet.</span></a><a href="img/moi-balcony.webp" style="--r:0.815"><img src="img/moi-balcony.webp" width="760" height="932" alt="Mohammed Abuhsan in the information centre vest above Tripoli harbour" loading="lazy"><span><b>Above the harbour, 2022</b>Tripoli harbour behind me and the vest of the information centre on. I joined in 2019 as a senior software engineer.</span></a><a href="img/desk-2026.webp" style="--r:0.938"><img src="img/desk-2026.webp" width="900" height="960" alt="Mohammed Abuhsan smiling at a desk with a laptop and two more screens" loading="lazy"><span><b>At the desk, 2026</b>Stores, payments and servers, all from this chair.</span></a><a href="img/balcony-2025.webp" style="--r:0.752"><img src="img/balcony-2025.webp" width="760" height="1010" alt="Mohammed Abuhsan above a car workshop" loading="lazy"><span><b>Above the workshop, 2025</b>I spent two years in supply chain for car distributors. It taught me what a stock system is really for.</span></a><a href="img/warehouse-2025.webp" style="--r:2.496"><img src="img/warehouse-2025.webp" width="1400" height="561" alt="Warehouse shelves with boxes, oils and car parts" loading="lazy"><span><b>Parts on the shelves, 2025</b>A place for every part, and every part in its place. I organised the warehouse with the 5S method.</span></a><a href="img/workshop-2025.webp" style="--r:0.750"><img src="img/workshop-2025.webp" width="900" height="1200" alt="Car workshop hall with lifts and parked cars seen from above" loading="lazy"><span><b>The workshop hall, 2025</b>Every car on a lift is waiting for something. My work was to have the part on the shelf before it was needed.</span></a></div></div>
 <div class="set"><div class="bar"><h3>Machines and cables</h3><div class="mv"><button data-d="-1" aria-label="Earlier photos in Machines and cables"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button><button data-d="1" aria-label="More photos in Machines and cables"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>

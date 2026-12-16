@@ -38,14 +38,16 @@ h1,h2,h3{font-weight:800;line-height:1;letter-spacing:-.03em;text-wrap:balance}
 button{font:inherit;color:inherit;cursor:pointer}
 button:disabled{cursor:not-allowed}
 .top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.6rem 2rem;padding:1.3rem var(--edge)}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);padding-block:.8rem;box-shadow:0 1px 0 var(--line)}html{scroll-padding-top:5rem}
+.top .call{background:var(--acc);color:var(--accink);font-weight:700;text-decoration:none;padding:.45rem .95rem;border-radius:.5rem}.top .call:hover{background:var(--ink)}
 .top b{font-weight:700;font-size:1.2rem}.nm{font:600 1.1rem PlexAr,sans-serif;margin-inline-start:.6rem;color:var(--soft)}
-.top nav a{padding:.4rem 0}.top nav{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem}
+.top nav a{padding:.4rem 0}.top nav{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem 1.4rem}
 
 .hero{padding:clamp(1.5rem,3.5vw,3rem) var(--edge) clamp(3rem,6vw,5rem)}
 .say-hi{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2rem clamp(2rem,6vw,6rem);align-items:center}
 h1{font-size:clamp(2.6rem,5.6vw,5.6rem);max-width:11em}
 .say-hi p{font-size:clamp(1.1rem,1.6vw,1.35rem);max-width:39rem;margin-top:1.4rem}
-.wall .wide{margin:2rem var(--edge) 0}.wide img,.wide video{width:100%;height:auto;max-height:82vh;object-fit:cover;object-position:50% 12%;background:#0c1838;display:block;border-radius:.8rem}
+.wall .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin:2rem var(--edge) 0}.wide img,.wide video{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:50% 12%;background:#0c1838;display:block;border-radius:.8rem}
 .say-hi img{width:clamp(9rem,33vw,30rem);height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;border-radius:.8rem;display:block}
 .go{display:flex;flex-wrap:wrap;gap:1rem 1.8rem;align-items:center}
 .go .main{background:var(--acc);color:var(--accink);font-weight:700;text-decoration:none;padding:.85rem 1.4rem;border-radius:.6rem}.go .main:hover{background:var(--ink)}
@@ -100,7 +102,7 @@ figure{margin:0}figcaption{margin-top:.6rem;font-size:.95rem;color:var(--soft)}
 .past figure{margin-top:2rem}.past figure img,.life img{width:100%;height:auto;display:block;border-radius:.8rem}
 .now{color:var(--soft)}.say-hi p.now{font-size:1.05rem}.say-hi p.now,.say-hi p.ar{margin-top:.9rem;text-wrap:balance}.lang{font-weight:700}.lang[lang=ar]{font:600 1.05rem PlexAr,sans-serif}
 figcaption b,.strip b,#cap b{display:block;color:var(--ink);font-weight:700;font-size:1.05rem;margin-bottom:.15rem}
-#cap{max-width:42rem}.sea figcaption{padding:0 var(--edge)}
+#cap{max-width:42rem}.sea figcaption{padding:0 var(--edge)}.sea img{max-height:62vh;object-fit:cover}
 #ask{margin-top:2.4rem;max-width:52rem;display:grid;gap:1.1rem}#ask[hidden],#ask .trap{display:none}
 #ask label{display:block;font-weight:700}#ask label span{font:600 1rem PlexAr,sans-serif;margin-inline-start:.4em}
 .f2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
@@ -116,11 +118,11 @@ figcaption b,.strip b,#cap b{display:block;color:var(--ink);font-weight:700;font
 .ver>div{background:var(--panel);padding:clamp(1.4rem,3vw,2.6rem)}.ver>div+div{background:var(--foot);color:var(--footink)}
 .ver h3{font-size:clamp(1.5rem,2.4vw,2.1rem);margin-bottom:1rem}.ver p{font-size:1.1rem;max-width:34rem}.ver p+p{margin-top:.9rem}
 .wall{padding-bottom:clamp(3.5rem,8vw,7rem)}.wall>h2,.bar{padding:0 var(--edge)}
-.set{margin-top:clamp(2.4rem,4.5vw,3.8rem)}
+.set{margin-top:clamp(2rem,3.4vw,2.8rem)}
 .bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1.1rem}.bar h3{font-size:clamp(1.45rem,2.4vw,2.1rem)}.bar small{font-weight:400;font-size:.62em;letter-spacing:0;color:var(--soft);margin-inline-start:.4em;white-space:nowrap}
 .mv:not(:has(button:enabled)){visibility:hidden}.mv{display:flex;gap:.5rem;flex:none}.mv button,dialog button{width:2.8rem;height:2.8rem;border-radius:50%;border:0;background:var(--key);display:grid;place-items:center}.mv button:not(:disabled):hover,dialog button:hover{background:var(--acc);color:var(--accink)}.mv button:disabled{opacity:.35}
 .mv svg,dialog svg{width:1.3rem;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-.strip{--h:clamp(18rem,27vw,24rem);display:flex;gap:1rem;overflow-x:auto;padding:.3rem var(--edge) .9rem;scroll-padding:0 var(--edge);scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.strip{--h:clamp(17rem,20vw,19rem);display:flex;gap:1rem;overflow-x:auto;padding:.3rem var(--edge) .9rem;scroll-padding:0 var(--edge);scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
 .strip a{flex:none;width:calc(var(--h)*var(--r));max-width:84vw;scroll-snap-align:start;text-decoration:none;cursor:zoom-in}
 .strip img{display:block;width:100%;height:var(--h);object-fit:cover;border-radius:.8rem}.strip a:hover img{outline:3px solid var(--acc);outline-offset:-3px}
 .strip span{display:block;margin-top:.7rem;font-size:1rem;line-height:1.45;color:var(--soft);max-width:26rem}
@@ -136,9 +138,9 @@ footer :focus-visible{outline-color:var(--footink)}
 footer>p{margin-top:1.2rem;max-width:38rem;font-size:1.1rem}
 .ar{font-family:PlexAr,sans-serif;line-height:1.8;text-align:start}
 .reach{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(2rem,6vw,6rem);margin-top:2.5rem}
-.reach div{display:flex;align-items:center;gap:1rem;border-top:1px solid color-mix(in srgb,var(--footink) 35%,transparent);padding:1.1rem 0}
-.reach dt{width:6.2rem;flex:none}.reach dd{margin:0;flex:1;min-width:0;font-size:clamp(1.05rem,1.7vw,1.4rem);font-weight:700;overflow-wrap:anywhere}
-.copy,.save{background:none;border:1.5px solid currentColor;border-radius:.5rem;padding:.3rem .8rem;font-weight:600}
+.reach div{display:flex;align-items:center;gap:1rem;border-top:1px solid color-mix(in srgb,var(--footink) 35%,transparent);padding:.55rem 0}
+.reach dt{width:6.2rem;flex:none}.reach dd a{display:inline-block;padding:.5rem 0}.reach dd{margin:0;flex:1;min-width:0;font-size:clamp(1.05rem,1.7vw,1.4rem);font-weight:700;overflow-wrap:anywhere}
+.copy{min-height:2.5rem}.go a,.life p a{display:inline-block;padding-block:.45rem}.copy,.save{background:none;border:1.5px solid currentColor;border-radius:.5rem;padding:.3rem .8rem;font-weight:600}
 .copy:hover,.save:hover{background:var(--footink);color:var(--foot)}
 .save{display:inline-block;margin-top:2rem;padding:.8rem 1.3rem;text-decoration:none;font-weight:700}
 
@@ -161,7 +163,8 @@ pre{margin-top:1.2rem;background:var(--accink);border-radius:.8rem;padding:1.1re
 @media (max-width:900px){.one{grid-template-columns:minmax(0,1fr)}.kit{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:560px){.kit{grid-template-columns:minmax(0,1fr);gap:1.8rem}.kit p{gap:.8rem 1.2rem}.say-hi .marks{order:-1;margin-top:1.2rem;gap:.8rem 1rem}pre{font-size:.8rem}.one text{font-size:20px}.one .lbl{font-size:18px}.pick span{padding:.6rem .9rem}}
 /*end*/
 @media (max-width:900px){.shop,.prod,.past,.two,.reach,.life,.ver{grid-template-columns:minmax(0,1fr)}.what{columns:1}.prod{align-items:start}.slip{min-height:0}}
-@media (max-width:560px){.say-hi{grid-template-columns:minmax(0,1fr);gap:1.4rem}.say-hi img{grid-row:1;width:100%;aspect-ratio:1/1;object-position:50% 8%}.say-hi>div{display:flex;flex-direction:column}.say-hi .go{order:-1}.say-hi h1{order:-2}h1{font-size:2.4rem}.xs{display:none}.top nav a{padding:.5rem 0}.f2{grid-template-columns:minmax(0,1fr)}dialog img{max-height:62dvh}.till{grid-template-columns:minmax(0,1fr)}.top nav{gap:.3rem .95rem;font-size:1rem}.mv{display:none}.past li{grid-template-columns:1fr;gap:0}.reach div{flex-wrap:wrap;gap:.1rem 1rem}.reach dd{font-size:clamp(.88rem,4vw,1.05rem)}.reach dt{width:100%}}
+@media (max-width:560px){html{scroll-padding-top:4.5rem}.top{top:-2.6rem;gap:.45rem}.top .call{padding:.4rem .7rem}.say-hi{grid-template-columns:minmax(0,1fr);gap:1.4rem}.say-hi img{grid-row:1;width:100%;aspect-ratio:1/1;object-position:50% 8%}.say-hi>div{display:flex;flex-direction:column}.say-hi .go{order:-1}.say-hi h1{order:-2}h1{font-size:2.4rem}.xs{display:none}.top nav a{padding:.5rem 0}.f2{grid-template-columns:minmax(0,1fr)}dialog img{max-height:62dvh}.till{grid-template-columns:minmax(0,1fr)}.top nav{gap:.3rem .95rem;font-size:1rem}.mv{display:none}.past li{grid-template-columns:1fr;gap:0}.reach div{flex-wrap:wrap;gap:.1rem 1rem}.reach dd{font-size:clamp(.88rem,4vw,1.05rem)}.reach dt{width:100%}}
+@media (max-width:700px){.wall .duo{grid-template-columns:minmax(0,1fr)}}@media (max-width:900px){.nm{display:none}}@media (min-width:561px) and (max-width:900px){.top nav{gap:.3rem 1rem}:lang(en) .top a[href="#photos"]{display:none}}@media (max-width:360px){.top nav a[href="#photos"]{display:none}.top nav{gap:.3rem .8rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 
 @font-face{font-family:PlexAr;src:url(../fonts/plexar4.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -172,7 +175,7 @@ h1,h2,h3{letter-spacing:0;line-height:1.3;font-weight:600}h1{line-height:1.25;fo
 .mv svg,.cap svg{transform:scaleX(-1)}.reach dd,.t{font-family:Bric,PlexAr,sans-serif}.t,.marks{direction:ltr}.t{text-align:right}.one text{font-family:PlexAr,Bric,sans-serif;font-weight:600}.reach dd a{unicode-bidi:isolate;direction:ltr;display:inline-block}
 @media (max-width:560px){h1{font-size:2.3rem}}
 </style></head><body>
-<div class="top"><b>محمد أبوحصان</b><nav aria-label="القائمة"><a href="#code">البرمجة</a><a href="#odoo">أودو</a><a class="xs" href="#work">البرامج</a><a class="xs" href="#past">الخبرة</a><a href="#photos">الصور</a><a href="#contact">كلّمني</a><a class="lang" href="../" lang="en" hreflang="en" data-lang="en">English</a></nav></div>
+<div class="top"><b>محمد أبوحصان</b><nav aria-label="القائمة"><a href="#code">البرمجة</a><a href="#odoo">أودو</a><a class="xs" href="#work">البرامج</a><a class="xs" href="#past">الخبرة</a><a href="#photos">الصور</a><a class="call" href="#contact">كلّمني</a><a class="lang" href="../" lang="en" hreflang="en" data-lang="en">English</a></nav></div>
 <header class="hero">
 <div class="say-hi"><div><h1>متاجر إلكترونية ودفع وأودو، ما توقفش.</h1>
 <p>أنا <b>محمد أبوحصان</b>، مبرمج ومدير تقنية في طرابلس. النت عندنا يطيح، والدفع لازم يتأكد، وأنا نحسب حساب الزوز من أول يوم.</p>
@@ -201,7 +204,7 @@ h1,h2,h3{letter-spacing:0;line-height:1.3;font-weight:600}h1{line-height:1.25;fo
 <p class="note">تجربة صغيرة في المتصفح متاعك، والسعر مثال. ما فيهاش دفع حقيقي.</p>
 </header>
 <main class="body">
-<h2>شن نخدم</h2>
+<h2>شن ندير</h2>
 <div class="what">
 <p><b>الدفع.</b> بوابات دفع محلية وتحويل مصرفي ومحافظ، في متاجر شغالة توا. السيرفر يسأل بوابة الدفع على المبلغ الحقيقي قبل ما يقبل الطلب.</p>
 <p><b>العمولات وتقسيم الأرباح.</b> أنظمة تحسب كل واحد كم له من كل بيعة، وتربط النتيجة بالحسابات.</p>
@@ -268,8 +271,8 @@ orderRouter.post(<i>'/orders'</i>, limit,
 <li><span>من 2017</span><div><b>مبرمج حر</b><br>متاجر وكاشير وأنظمة داخلية، مع الوظائف اللي فوق.</div></li>
 <li><span>من 2016 لـ2018</span><div><b>مدير محل قطع غيار</b><br>وقفت في المحل قبل ما نبرمج للمحلات.</div></li></ul></section>
 <section class="wall" id="photos"><h2>وين صار الشغل</h2>
-<figure class="wide"><img src="../img/launch-2022.webp" width="1600" height="900" alt="محمد أبوحصان على طاولة في حفل الإطلاق" loading="lazy"><figcaption><b>يوم الإطلاق، 2022</b> تطبيق الداخلية موبايل وبوابة خدمات المنتسبين يطلعو للناس. وجزء كبير من الشغل في الاثنين من إيدي.</figcaption></figure>
-<figure class="wide"><video src="../media/roof-2022.mp4" poster="../img/roof-2022.webp" width="1280" height="720" preload="none" controls muted loop playsinline aria-label="تصوير درون: محمد أبوحصان فوق برج يصلّح في هوائي، وعمارات طرابلس وراه"></video><figcaption><b>فوق البرج، يونيو 2022</b> في منظومات تبي كود، وفي منظومات تبي حد يطلع يصلّح الهوائي.</figcaption></figure>
+<div class="duo"><figure class="wide"><img src="../img/launch-2022.webp" width="1600" height="900" alt="محمد أبوحصان على طاولة في حفل الإطلاق" loading="lazy"><figcaption><b>يوم الإطلاق، 2022</b> تطبيق الداخلية موبايل وبوابة خدمات المنتسبين يطلعو للناس. وجزء كبير من الشغل في الاثنين من إيدي.</figcaption></figure>
+<figure class="wide"><video src="../media/roof-2022.mp4" poster="../img/roof-2022.webp" width="1280" height="720" preload="none" controls muted loop playsinline aria-label="تصوير درون: محمد أبوحصان فوق برج يصلّح في هوائي، وعمارات طرابلس وراه"></video><figcaption><b>فوق البرج، يونيو 2022</b> في منظومات تبي كود، وفي منظومات تبي حد يطلع يصلّح الهوائي.</figcaption></figure></div>
 <div class="set"><div class="bar"><h3>في الشغل</h3><div class="mv"><button data-d="-1" aria-label="صور قبل، في الشغل"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button><button data-d="1" aria-label="صور أكثر، في الشغل"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
 <div class="strip" tabindex="0" role="group" aria-label="في الشغل"><a href="../img/moi-desk-2022.webp" style="--r:1.777"><img src="../img/moi-desk-2022.webp" width="1500" height="844" alt="محمد أبوحصان على مكتبه بصدرية مركز المعلومات" loading="lazy"><span><b>مركز المعلومات، 2022</b>خمس سنين على أنظمة داخل شبكات خاصة. المكتب نقدر نوريهالك، الشاشة لا.</span></a><a href="../img/hall-2022.webp" style="--r:0.644"><img src="../img/hall-2022.webp" width="760" height="1180" alt="محمد أبوحصان واقف في ممر الفندق قبل الحفل" loading="lazy"><span><b>قبل الضيوف، 2022</b>القاعة يوم الإطلاق، والدنيا مازالت هادية.</span></a><a href="../img/moi-balcony.webp" style="--r:0.815"><img src="../img/moi-balcony.webp" width="760" height="932" alt="محمد أبوحصان بصدرية مركز المعلومات فوق ميناء طرابلس" loading="lazy"><span><b>فوق الميناء، 2022</b>ميناء طرابلس وراي، وصدرية مركز المعلومات عليّ. دخلت في 2019 مهندس برمجيات أول.</span></a><a href="../img/desk-2026.webp" style="--r:0.938"><img src="../img/desk-2026.webp" width="900" height="960" alt="محمد أبوحصان يضحك على مكتب فيه لابتوب وشاشتين" loading="lazy"><span><b>على المكتب، 2026</b>متاجر ودفع وسيرفرات، كلهم من الكرسي هذا.</span></a><a href="../img/balcony-2025.webp" style="--r:0.752"><img src="../img/balcony-2025.webp" width="760" height="1010" alt="محمد أبوحصان فوق ورشة سيارات" loading="lazy"><span><b>فوق الورشة، 2025</b>خدمت عامين في الإمداد عند موزعي سيارات. غادي فهمت نظام المخزون لشن يصلح بالحق.</span></a><a href="../img/warehouse-2025.webp" style="--r:2.496"><img src="../img/warehouse-2025.webp" width="1400" height="561" alt="رفوف مخزن فيها كراتين وزيوت وقطع سيارات" loading="lazy"><span><b>القطع على الرفوف، 2025</b>مكان لكل قطعة، وكل قطعة في مكانها. نظمت المخزن بطريقة 5S.</span></a><a href="../img/workshop-2025.webp" style="--r:0.750"><img src="../img/workshop-2025.webp" width="900" height="1200" alt="صالة ورشة سيارات من فوق" loading="lazy"><span><b>صالة الورشة، 2025</b>كل سيارة مرفوعة تراجي في حاجة. وشغلي إن القطعة تكون على الرف قبل ما يحتاجوها.</span></a></div></div>
 <div class="set"><div class="bar"><h3>أجهزة وكوابل</h3><div class="mv"><button data-d="-1" aria-label="صور قبل، أجهزة وكوابل"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button><button data-d="1" aria-label="صور أكثر، أجهزة وكوابل"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
