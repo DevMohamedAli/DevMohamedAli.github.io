@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Abuhsan, full-stack developer in Tripoli</title>
+<link rel="canonical" href="https://devmohamedali.github.io/">
+<meta name="theme-color" content="#b9ead2">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://devmohamedali.github.io/">
+<meta property="og:title" content="Mohammed Abuhsan, full-stack developer">
+<meta property="og:description" content="Try to break my shop: cut the internet, or try to pay less.">
+<meta property="og:image" content="https://devmohamedali.github.io/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="Full-stack developer in Tripoli, Libya. Try a small shop that survives lost internet and fake payments.">
+<style>
+@font-face{font-family:Bric;src:url(fonts/bricolage.woff2) format("woff2");font-weight:300 800;font-display:swap}
+@font-face{font-family:Slip;src:url(fonts/dmmono.woff2) format("woff2");font-display:swap}
+@font-face{font-family:PlexAr;src:url(fonts/plexar6.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--mint:#b9ead2;--deep:#0a3d30;--leaf:#12705a;--pink:#d42a68;--paper:#fffefb;--pale:#e3f7ee;--edge:clamp(1.1rem,4.5vw,4.5rem)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 1.06rem/1.55 Bric,system-ui,sans-serif;color:var(--deep);background:var(--mint)}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+h1,h2,h3{font-weight:800;line-height:1;letter-spacing:-.03em;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}
+button:disabled{cursor:not-allowed;opacity:.45}
+.top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem 2rem;padding:1.4rem var(--edge)}
+.top b{font-weight:700;font-size:1.2rem}.top .nm{font:600 1.1rem PlexAr,sans-serif;margin-left:.6rem}.top>span{display:flex;gap:1.4rem}
+.hero{padding:clamp(1.5rem,4vw,3.5rem) var(--edge) clamp(3rem,6vw,5rem)}
+h1{font-size:clamp(3.1rem,8.4vw,8rem);max-width:10.5em}
+.hero>p{font-size:clamp(1.1rem,1.6vw,1.35rem);max-width:39rem;margin-top:1.5rem}
+.shop{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,4rem);margin-top:2.75rem;align-items:start}
+.till{background:var(--deep);color:var(--pale);border-radius:1.4rem;padding:clamp(1.1rem,2.4vw,2rem)}
+.net{display:flex;align-items:center;justify-content:space-between;gap:1rem;width:100%;background:none;border:0;padding:0;font-weight:700;font-size:1.2rem;text-align:left}
+.net i{flex:none;width:4.2rem;height:2.2rem;border-radius:2rem;background:#3dd69b;position:relative;transition:background .2s}
+.net i::after{content:"";position:absolute;top:.25rem;left:2.25rem;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--paper);transition:left .2s}
+.net[aria-checked=false] i{background:var(--pink)}.net[aria-checked=false] i::after{left:.25rem}
+.goods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem;margin:1.4rem 0}
+.goods button{background:#12513f;border:2px solid transparent;border-radius:.9rem;padding:1rem .8rem;text-align:left;line-height:1.25}
+.goods button:hover,.goods button[aria-pressed=true]{border-color:#3dd69b}
+.goods b{display:block;font-size:1.1rem}
+.pay{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem}
+.pay button{background:var(--paper);color:var(--deep);border:0;border-radius:.9rem;padding:.95rem .6rem;font-weight:700;line-height:1.2}
+.pay button:not(:disabled):hover{background:#3dd69b}
+.pay .cheat{background:var(--pink);color:#fff}.pay .cheat:not(:disabled):hover{background:#a91b50}
+.say{min-height:4.9em;margin-top:1.3rem;font-size:1.08rem}
+.books{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem;border-top:2px solid #1d6450;padding-top:1.2rem;margin-top:.6rem}
+.books div{display:flex;flex-direction:column;justify-content:space-between}
+.books dt{font-size:.9rem;color:#a5d8c5;line-height:1.3}.books dd{margin:0;font-weight:800;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.slip{background:var(--paper);color:#222;font:400 .93rem/1.6 Slip,ui-monospace,monospace;padding:1.6rem 1.4rem 2.4rem;min-height:21rem;transform:rotate(1.2deg);clip-path:polygon(0 0,100% 0,100% calc(100% - .7rem),95% 100%,90% calc(100% - .7rem),85% 100%,80% calc(100% - .7rem),75% 100%,70% calc(100% - .7rem),65% 100%,60% calc(100% - .7rem),55% 100%,50% calc(100% - .7rem),45% 100%,40% calc(100% - .7rem),35% 100%,30% calc(100% - .7rem),25% 100%,20% calc(100% - .7rem),15% 100%,10% calc(100% - .7rem),5% 100%,0 calc(100% - .7rem))}
+.slip h2{font:600 1.5rem/1.5 PlexAr,sans-serif;text-align:center;letter-spacing:0}
+.slip .sub{text-align:center;border-bottom:1px dashed #999;padding-bottom:.8rem;margin-bottom:.8rem}
+.slip ol{list-style:none;padding:0;display:grid;gap:.5rem}
+.slip li{display:grid;grid-template-columns:1fr auto;gap:0 1rem;animation:print .35s steps(5)}
+.slip small{grid-column:1/-1;font-size:.82rem;color:#5f5f5f}
+.slip li.no,.slip li.no small{color:#b81c55}.slip li.wait small{color:#9a5b00}
+@keyframes print{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+.note{margin-top:1.4rem!important;font-size:.95rem!important}
+.body{background:var(--paper);padding:clamp(3.5rem,8vw,7rem) var(--edge)}
+h2{font-size:clamp(2.1rem,5vw,4.2rem)}
+.what{columns:2;column-gap:5vw;margin-top:2rem;max-width:74rem;font-size:1.15rem}
+.what p{break-inside:avoid;padding-bottom:1.4rem}
+.prod{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,4rem);align-items:end;margin-top:3rem}
+.prod img{width:100%;height:auto;display:block;border-radius:1rem;border:2px solid var(--deep)}
+.prod h3{font-size:clamp(1.8rem,3vw,2.6rem);margin-bottom:.7rem}
+.prod p+p{margin-top:.6rem}.t{color:var(--leaf)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.5rem,4vw,4rem);margin-top:4rem}
+.two .prod{display:block;margin:0}.two img{aspect-ratio:16/10;object-fit:cover;object-position:top;margin-bottom:1.3rem}
+.own{margin-top:clamp(4rem,8vw,7rem)}
+.past{background:var(--pale);padding:clamp(3.5rem,8vw,7rem) var(--edge);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:2.5rem 5vw}
+.past ul{list-style:none;padding:0;display:grid;gap:1.4rem;align-content:start}
+.past li{display:grid;grid-template-columns:8rem minmax(0,1fr);gap:1rem}.past b{font-weight:700}
+.me{width:min(100%,20rem);height:auto;border-radius:1rem;margin-top:1.5rem;display:block}
+footer{background:var(--pink);color:#fff;padding:clamp(3.5rem,8vw,7rem) var(--edge)}
+footer p{margin-top:1.2rem;max-width:36rem}footer .mail{font-size:clamp(1.15rem,3.6vw,2.6rem);font-weight:700;max-width:none;overflow-wrap:anywhere}
+footer .l{display:flex;gap:1.4rem}footer :focus-visible{outline-color:#fff}
+@media (max-width:820px){.shop,.prod,.past,.two{grid-template-columns:minmax(0,1fr)}.what{columns:1}.prod{align-items:start}.slip{min-height:0}.books{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.goods button{padding:.8rem .6rem}.pay button{font-size:.95rem;padding:.85rem .4rem}.past li{grid-template-columns:1fr;gap:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+.two img[src*=midad]{object-position:50% 29%}
+</style></head><body>
+<div class="top"><b>Mohammed Abuhsan <span lang="ar" dir="rtl" class="nm">محمد أبوحصان</span></b><span><a href="#work">Products</a><a href="#past">Experience</a><a href="#contact">Contact</a></span></div>
+<header class="hero">
+<h1>Try to break my shop.</h1>
+<p>I am <b>Mohammed Abuhsan</b>, a full-stack developer and IT manager in Tripoli, where the internet drops and payments need checking. This is how the systems I build behave. Cut the line, or try to pay less.</p>
+<div class="shop">
+<div class="till">
+<button class="net" role="switch" aria-checked="true" id="net"><span id="netText">Internet is on</span><i></i></button>
+<div class="goods" id="goods" role="group" aria-label="Choose a product">
+<button aria-pressed="true" data-n="Shirt" data-p="75"><b>Shirt</b>75 LYD</button><button aria-pressed="false" data-n="Jeans" data-p="120"><b>Jeans</b>120 LYD</button><button aria-pressed="false" data-n="Shoes" data-p="180"><b>Shoes</b>180 LYD</button></div>
+<div class="pay"><button id="cash">Pay in cash</button><button id="card">Pay by card</button><button id="cheat" class="cheat">Pay 1 dinar, say it was full</button></div>
+<p class="say" id="say" role="status">Pick a product and pay. Then cut the internet and sell again.</p>
+<dl class="books"><div><dt>Saved on this till</dt><dd id="bT">0</dd></div><div><dt>On the server</dt><dd id="bS">0</dd></div><div><dt>Sales in the books</dt><dd id="bM">0</dd></div><div><dt>Seller’s 5%</dt><dd id="bC">0</dd></div></dl>
+</div>
+<div class="slip"><h2 lang="ar" dir="rtl">دكان أبوحصان</h2><p class="sub">Abuhsan’s shop, Tripoli</p><ol id="slip"></ol></div>
+</div>
+<p class="note">A small simulation in your browser, with example prices and an example commission. No real payments.</p>
+</header>
+<main class="body">
+<h2>The same ideas, in real work</h2>
+<div class="what">
+<p><b>Payments.</b> Local card gateways, bank transfers and wallets in live stores. The server asks the gateway for the real amount before it accepts an order.</p>
+<p><b>Commissions and profit sharing.</b> Systems that work out who earned what from each sale, and connect the result to the accounts.</p>
+<p><b>Odoo 17.</b> Customers, orders, stock and invoices in one place, then records compared to find differences.</p>
+<p><b>Servers.</b> Docker and Nginx on Linux, releases that can roll back, and backups I test by restoring them.</p>
+<p>Much of my client work is confidential, so I show the skills here and my own products below.</p></div>
+<h2 class="own" id="work">Products I built myself</h2>
+<article class="prod"><img src="img/moonlypos.webp" width="1400" height="875" alt="MoonlyPOS sale screen" loading="lazy"><div><h3>MoonlyPOS</h3><p>The real version of the till above: point of sale for clothing stores, in beta. It sells offline, then syncs every device.</p><p class="t">Electron, Node.js, SQLite, PostgreSQL</p><p><a href="https://moonlypos.com">moonlypos.com</a></p></div></article>
+<div class="two">
+<article class="prod"><img src="img/midad.webp" width="520" height="1125" alt="Midad home screen" loading="lazy"><h3>Midad</h3><p>A live study app for university students. It reads a printed timetable from a photo and works offline.</p><p class="t">Expo, TypeScript, Fastify, PostgreSQL</p></article>
+<article class="prod"><img src="img/djira.webp" width="1440" height="924" alt="Djira search page" loading="lazy"><h3>Djira</h3><p>A car rental demo. Two people could book one car at the same moment, so the database refuses the second booking.</p><p class="t">Next.js, Node.js, PostgreSQL, Redis</p></article></div>
+</main>
+<section class="past" id="past"><div><h2>More than eight years</h2><img class="me" src="img/me.webp" width="900" height="1268" alt="Mohammed Abuhsan" loading="lazy"></div>
+<ul><li><span>2026 to now</span><div><b>IT Manager, freelance contract</b><br>A holding group in Tripoli. Online sales, payments, Odoo and servers.</div></li>
+<li><span>2024 to 2025</span><div><b>Supply Chain and Operations Specialist</b><br>Two car distributors. Warehouse, parts procurement and stock forecasting.</div></li>
+<li><span>2022 to 2024</span><div><b>Director of IT, Al Mada Passenger Transport</b><br>Led the IT team, hired technical staff, and worked with payment companies on prepaid cards.</div></li>
+<li><span>2019 to 2024</span><div><b>Senior Software Engineer, Ministry of Interior</b><br>Secure internal systems and mobile apps. Remote from 2022.</div></li>
+<li><span>2019</span><div><b>Software Developer, Zajel Internet Services</b><br>Database and back end of an internal ERP.</div></li>
+<li><span>Since 2006</span><div><b>In front of a computer</b><br>My father bought me a PC, and I have not really left that chair.</div></li></ul></section>
+<footer id="contact"><h2>Now give me something real to fix.</h2><p>I take remote work, contracts and jobs in Tripoli. Write to me in Arabic or English.</p><p class="mail"><a href="mailto:muhammedabohsan@gmail.com">muhammedabohsan@gmail.com</a></p><p class="l"><a href="https://www.linkedin.com/in/mhab95/">LinkedIn</a><a href="https://github.com/DevMohamedAli">GitHub</a></p></footer>
+<script>
+const $=i=>document.getElementById(i);let on=true,n=0,queue=[],srv=0,sum=0,busy=false,pick=$('goods').children[0];
+const wait=t=>new Promise(r=>setTimeout(r,t)),say=t=>$('say').textContent=t;
+const draw=()=>{$('bT').textContent=queue.length;$('bS').textContent=srv;$('bM').textContent=sum;$('bC').textContent=+(sum*.05).toFixed(2);$('net').setAttribute('aria-checked',on);$('netText').textContent=on?'Internet is on':'Internet is off';$('card').disabled=$('cheat').disabled=!on||busy;$('cash').disabled=$('net').disabled=busy};
+const line=(name,price,note,cls)=>{const l=document.createElement('li');l.className=cls||'';for(const[t,x]of[['span',name],['span',price],['small',note]]){const e=document.createElement(t);e.textContent=x;l.append(e)}$('slip').prepend(l);while($('slip').children.length>6)$('slip').lastChild.remove();return l};
+const book=s=>{srv++;sum+=s.p};
+const now=()=>({id:++n,n:pick.dataset.n,p:+pick.dataset.p});
+$('goods').onclick=e=>{const b=e.target.closest('button');if(!b)return;pick.setAttribute('aria-pressed',false);pick=b;b.setAttribute('aria-pressed',true)};
+$('cash').onclick=()=>{const s=now();if(on){book(s);line(`#${s.id} ${s.n}`,s.p,'Cash. In the books.');say('Sold. The server and the books have it already.')}else{s.li=line(`#${s.id} ${s.n}`,s.p,'Cash. Waiting for internet.','wait');queue.push(s);say(`Still selling. ${queue.length===1?'One sale is':queue.length+' sales are'} safe on this till. Turn the internet back on to sync.`)}draw()};
+$('card').onclick=async()=>{const s=now();busy=true;draw();say('The server is asking the gateway how much was really paid.');await wait(900);book(s);line(`#${s.id} ${s.n}`,s.p,'Card. Confirmed by the gateway.');say(`The gateway confirmed ${s.p} LYD, so the order was accepted.`);busy=false;draw()};
+$('cheat').onclick=async()=>{const s=now();busy=true;draw();say(`Your browser says ${s.p} LYD was paid. The server is asking the gateway.`);await wait(1100);line(`#${s.id} ${s.n}`,'0','Refused. The gateway received 1.','no');say(`Nice try. The gateway received 1 LYD, not ${s.p}. No order, and nothing in the books.`);busy=false;draw()};
+$('net').onclick=async()=>{on=!on;draw();if(!on)return say('Line cut. Cards have to wait, but the shop can still sell for cash.');if(!queue.length)return say('Back online. Nothing was waiting.');busy=true;const k=queue.length;while(queue.length){say('Back online. Sending the saved sales in order.');draw();await wait(550);const s=queue.shift();book(s);s.li.className='';s.li.lastChild.textContent='Cash. Synced to the books.'}busy=false;draw();say(`${k===1?'The sale is':k===2?'Both sales are':'All '+k+' sales are'} on the server. Nothing lost, nothing counted twice.`)};
+line('Welcome','','Your sales print here.');draw();
+</script></body></html>
