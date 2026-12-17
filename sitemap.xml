@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-<url><loc>https://devmohamedali.github.io/</loc><lastmod>2026-12-16</lastmod>
+<url><loc>https://devmohamedali.github.io/</loc><lastmod>2026-12-17</lastmod>
 <image:image><image:loc>https://devmohamedali.github.io/img/me.webp</image:loc></image:image>
+<image:image><image:loc>https://devmohamedali.github.io/img/desk/hero.webp</image:loc></image:image>
 <image:image><image:loc>https://devmohamedali.github.io/img/moonlypos.webp</image:loc></image:image>
 <image:image><image:loc>https://devmohamedali.github.io/img/midad.webp</image:loc></image:image>
 <image:image><image:loc>https://devmohamedali.github.io/img/djira.webp</image:loc></image:image>
@@ -31,6 +32,6 @@
 <image:image><image:loc>https://devmohamedali.github.io/img/harbour.webp</image:loc></image:image>
 <image:image><image:loc>https://devmohamedali.github.io/img/theatre.webp</image:loc></image:image>
 <video:video><video:thumbnail_loc>https://devmohamedali.github.io/img/roof-2022.webp</video:thumbnail_loc><video:title>Mohammed Abuhsan fixing an antenna on a mast in Tripoli</video:title><video:description>Drone view over Tripoli, June 2022.</video:description><video:content_loc>https://devmohamedali.github.io/media/roof-2022.mp4</video:content_loc></video:video></url>
-<url><loc>https://devmohamedali.github.io/ar/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://devmohamedali.github.io/ar/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://devmohamedali.github.io/ar/stories.html</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>
