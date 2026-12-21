@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أودو للشركات المتعددة: البيع بين الشركات والتقارير المجمعة | محمد أبوحصان</title>
+<link rel="canonical" href="https://devmohamedali.github.io/ar/articles/odoo-intercompany-consolidation.html">
+<meta name="description" content="حين يكون كل فرع شركة مستقلة: كيف تبيع شركة لأختها دون إدخال الفاتورة مرتين، وكيف يرى المالك الصورة كاملة.">
+<meta name="author" content="Mohammed Abuhsan">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Mohammed Abuhsan">
+<meta property="og:locale" content="ar_LY">
+<meta property="og:url" content="https://devmohamedali.github.io/ar/articles/odoo-intercompany-consolidation.html">
+<meta property="og:title" content="أودو للشركات المتعددة: البيع بين الشركات والتقارير المجمعة">
+<meta property="og:description" content="حين يكون كل فرع شركة مستقلة: كيف تبيع شركة لأختها دون إدخال الفاتورة مرتين، وكيف يرى المالك الصورة كاملة.">
+<meta property="og:image" content="https://devmohamedali.github.io/img/articles/odoo-intercompany-consolidation.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F1B1D">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../fonts/plexar4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/article.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"ar","headline":"أودو للشركات المتعددة: البيع بين الشركات والتقارير المجمعة","description":"حين يكون كل فرع شركة مستقلة: كيف تبيع شركة لأختها دون إدخال الفاتورة مرتين، وكيف يرى المالك الصورة كاملة.","datePublished":"2026-12-22","image":"https://devmohamedali.github.io/img/articles/odoo-intercompany-consolidation.jpg","url":"https://devmohamedali.github.io/ar/articles/odoo-intercompany-consolidation.html","author":{"@type":"Person","@id":"https://devmohamedali.github.io/#me","name":"محمد أبوحصان"}}</script>
+</head><body>
+<div class="top"><a class="me" href="../">محمد أبوحصان</a><nav aria-label="القائمة"><a href="./">المقالات</a><a href="../hire.html">اعمل معي</a><a class="call" href="https://wa.me/218918326171">راسلني على واتساب</a></nav></div>
+<main><article>
+<header><a class="kind" href="./#branches">سلسلة أودو: الفروع</a><h1>أودو للشركات المتعددة: البيع بين الشركات والتقارير المجمعة</h1>
+<p class="lead">حين يكون كل فرع شركة مستقلة: كيف تبيع شركة لأختها دون إدخال الفاتورة مرتين، وكيف يرى المالك الصورة كاملة.</p><p class="meta"><time datetime="2026-12-22">22 ديسمبر 2026</time>، قراءة 3 دقائق</p></header>
+<div class="by"><img src="../../img/me.webp" width="96" height="96" alt="" loading="lazy"><p><b>محمد أبوحصان</b><span>مبرمج ومدير تقنية في طرابلس. يعمل على أودو 17 يوميًا ويكتب له وحدات خاصة.</span></p></div>
+<div class="text">
+<p>في مقالة سابقة شرحت متى يكون الفرع شركة مستقلة في أودو. هنا ما يأتي بعد هذا القرار: الشركات تبيع لبعضها، والمالك يريد رقمًا واحدًا لكل المجموعة.</p>
+<figure class="fig"><svg viewBox="0 0 400 370" role="img" aria-label="الشركات المستقلة تحت مالك واحد"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ahd"/></marker></defs><text x="390" y="24" class="t1 end">شركة واحدة بمخازن</text><rect x="130" y="36" width="140" height="36" rx="10" class="bx acc"/><text x="200.0" y="55.0" class="t1">المخزن الرئيسي</text><path d="M200 72V86H300V94" class="ln"/><rect x="230" y="96" width="140" height="34" rx="10" class="bx"/><text x="300.0" y="114.0" class="t1">فرع 1</text><path d="M200 72V86H100V94" class="ln"/><rect x="30" y="96" width="140" height="34" rx="10" class="bx"/><text x="100.0" y="114.0" class="t1">فرع 2</text><text x="390" y="164" class="t1 end">شركة أم وفروع</text><rect x="130" y="176" width="140" height="36" rx="10" class="bx acc"/><text x="200.0" y="195.0" class="t1">الشركة الأم</text><path d="M200 212V226H300V234" class="ln"/><rect x="230" y="236" width="140" height="34" rx="10" class="bx"/><text x="300.0" y="254.0" class="t1">فرع 1</text><path d="M200 212V226H100V234" class="ln"/><rect x="30" y="236" width="140" height="34" rx="10" class="bx"/><text x="100.0" y="254.0" class="t1">فرع 2</text><text x="390" y="304" class="t1 end">شركات مستقلة</text><rect x="268" y="316" width="124" height="36" rx="10" class="bx acc"/><text x="330.0" y="335.0" class="t1">شركة 1</text><rect x="138" y="316" width="124" height="36" rx="10" class="bx acc"/><text x="200.0" y="335.0" class="t1">شركة 2</text><rect x="8" y="316" width="124" height="36" rx="10" class="bx acc"/><text x="70.0" y="335.0" class="t1">شركة 3</text></svg><figcaption>الشركات المستقلة تحت مالك واحد</figcaption></figure>
+<h2>البيع بين الشركات</h2>
+<p>حين تبيع الشركة الرئيسية بضاعة لشركة فرعية، يحتاج الأمر إلى فاتورة بيع عند الأولى وفاتورة شراء عند الثانية. إدخالهما يدويًا يعني عملًا مضاعفًا، وفرقًا محتملًا بين الرقمين.</p>
+<p>في إعدادات الشركات خيار المعاملات بين الشركات (Inter-Company Transactions): حين تُصدر فاتورة لشركة أخرى في نفس النظام، تُنشأ فاتورة الشراء المقابلة عندها تلقائيًا. ويمكن تعميمها على أوامر البيع والشراء أيضًا. هذه الميزة من النسخة المدفوعة Enterprise.</p>
+<h2>الأسعار بين الشركات</h2>
+<p>أنشئ قائمة أسعار خاصة للبيع بين الشركات، بالتكلفة أو بهامش صغير متفق عليه. فلا تظهر أرباح وهمية عند الشركة البائعة على بضاعة لم تخرج من المجموعة.</p>
+<h2>التقارير المجمعة</h2>
+<ul>
+<li><b>عرض عدة شركات معًا:</b> يختار المالك الشركات من أعلى الشاشة، فتُجمع تقارير المبيعات والمخزون لها.</li>
+<li><b>التوحيد المحاسبي (Consolidation):</b> لقائمة دخل وميزانية موحدة للمجموعة، مع استبعاد المعاملات الداخلية. هذا أيضًا من Enterprise، ويحتاج إلى ضبط مع المحاسب.</li>
+</ul>
+<h2>الصلاحيات</h2>
+<ul>
+<li>موظف الشركة الفرعية يعمل في شركته فقط.</li>
+<li>المحاسب الرئيسي يرى كل الشركات.</li>
+<li>المالك يرى التقارير المجمعة دون أن يحتاج إلى الدخول لكل شركة.</li>
+</ul>
+<h2>قبل أن تبدأ</h2>
+<p>اتفق مع المحاسب على أسعار البيع الداخلي، وعلى الحسابات التي تُستبعد في التوحيد. القرار المحاسبي يأتي أولًا، ثم يُضبط في النظام.</p>
+<h2>أخطاء شائعة</h2>
+<ul>
+<li>فاتورة البيع الداخلي تُدخل في شركة واحدة فقط، فلا تتطابق الأرصدة.</li>
+<li>البيع الداخلي بسعر البيع للزبائن، فتتضخم أرباح الشركة البائعة.</li>
+<li>جمع الأرقام يدويًا في Excel كل شهر بدل التقارير المجمعة.</li>
+</ul>
+</div>
+<aside class="cta"><h2>تجهّز أودو لنشاطك؟</h2><p>أخبرني بنوع نشاطك وعدد فروعك، وسأخبرك بما يحتاجه الإعداد وما لا يحتاجه.</p>
+<p class="go"><a class="main" href="https://wa.me/218918326171">راسلني على واتساب</a><a href="../hire.html">طرق العمل معي</a></p></aside>
+</article>
+<nav class="pn" aria-label="مقالات أخرى"><a class="p" href="odoo-promotions-pricelists.html"><small>السابقة</small>أودو للعروض: قوائم الأسعار والخصومات والكوبونات</a><a class="n" href="odoo-data-migration.html"><small>التالية</small>الانتقال إلى أودو: نقل البيانات من Excel والنظام القديم</a></nav>
+</main>
+<footer><p>محمد أبوحصان، مبرمج ومدير تقنية في طرابلس. أعمل على أودو 17 يوميًا، وأكتب له وحدات خاصة.</p>
+<p class="tm">Odoo علامة تجارية لشركة Odoo S.A. وهذه المقالات شخصية ولا تمثل الشركة.</p></footer>
+</body></html>

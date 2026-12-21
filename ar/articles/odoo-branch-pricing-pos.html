@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أودو للفروع: سعر لكل مدينة ونقطة بيع لكل فرع | محمد أبوحصان</title>
+<link rel="canonical" href="https://devmohamedali.github.io/ar/articles/odoo-branch-pricing-pos.html">
+<meta name="description" content="الأسعار تختلف بين المدن، وكل فرع له كاشيره وخزينته. كيف يُضبط هذا دون أن تتعدد الأصناف.">
+<meta name="author" content="Mohammed Abuhsan">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Mohammed Abuhsan">
+<meta property="og:locale" content="ar_LY">
+<meta property="og:url" content="https://devmohamedali.github.io/ar/articles/odoo-branch-pricing-pos.html">
+<meta property="og:title" content="أودو للفروع: سعر لكل مدينة ونقطة بيع لكل فرع">
+<meta property="og:description" content="الأسعار تختلف بين المدن، وكل فرع له كاشيره وخزينته. كيف يُضبط هذا دون أن تتعدد الأصناف.">
+<meta property="og:image" content="https://devmohamedali.github.io/img/articles/odoo-branch-pricing-pos.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F1B1D">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../fonts/plexar4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/article.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"ar","headline":"أودو للفروع: سعر لكل مدينة ونقطة بيع لكل فرع","description":"الأسعار تختلف بين المدن، وكل فرع له كاشيره وخزينته. كيف يُضبط هذا دون أن تتعدد الأصناف.","datePublished":"2026-12-22","image":"https://devmohamedali.github.io/img/articles/odoo-branch-pricing-pos.jpg","url":"https://devmohamedali.github.io/ar/articles/odoo-branch-pricing-pos.html","author":{"@type":"Person","@id":"https://devmohamedali.github.io/#me","name":"محمد أبوحصان"}}</script>
+</head><body>
+<div class="top"><a class="me" href="../">محمد أبوحصان</a><nav aria-label="القائمة"><a href="./">المقالات</a><a href="../hire.html">اعمل معي</a><a class="call" href="https://wa.me/218918326171">راسلني على واتساب</a></nav></div>
+<main><article>
+<header><a class="kind" href="./#branches">سلسلة أودو: الفروع</a><h1>أودو للفروع: سعر لكل مدينة ونقطة بيع لكل فرع</h1>
+<p class="lead">الأسعار تختلف بين المدن، وكل فرع له كاشيره وخزينته. كيف يُضبط هذا دون أن تتعدد الأصناف.</p><p class="meta"><time datetime="2026-12-22">22 ديسمبر 2026</time>، قراءة 3 دقائق</p></header>
+<div class="by"><img src="../../img/me.webp" width="96" height="96" alt="" loading="lazy"><p><b>محمد أبوحصان</b><span>مبرمج ومدير تقنية في طرابلس. يعمل على أودو 17 يوميًا ويكتب له وحدات خاصة.</span></p></div>
+<div class="text">
+<p>النقل من طرابلس إلى سبها له تكلفة، فالسعر في الجنوب قد يختلف عن الساحل. والخطأ الشائع هو إنشاء صنف مكرر لكل مدينة، فتتشتت التقارير ويختلط المخزون.</p>
+<figure class="fig"><svg viewBox="0 0 400 226" role="img" aria-label="السعر يأتي من قائمة الفرع"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ahd"/></marker></defs><rect x="40" y="8" width="320" height="56" rx="10" class="bx"/><text x="200.0" y="27.0" class="t1">صنف واحد</text><text x="200.0" y="49.0" class="t2">في كل الفروع</text><path d="M200 66L200 82" class="ar" marker-end="url(#ah)"/><rect x="40" y="84" width="320" height="56" rx="10" class="bx"/><text x="200.0" y="103.0" class="t1">قائمة أسعار الفرع</text><text x="200.0" y="125.0" class="t2">سعر المنطقة</text><path d="M200 142L200 158" class="ar" marker-end="url(#ah)"/><rect x="40" y="160" width="320" height="56" rx="10" class="bx acc"/><text x="200.0" y="179.0" class="t1">نقطة بيع الفرع</text><text x="200.0" y="201.0" class="t2">مخزنه وخزينته وموظفوه</text></svg><figcaption>السعر يأتي من قائمة الفرع</figcaption></figure>
+<h2>صنف واحد وقوائم أسعار متعددة</h2>
+<p>الصنف يبقى واحدًا في أودو، والسعر يأتي من قائمة الأسعار (Pricelist). أنشئ قائمة لكل منطقة أو فرع: «أسعار طرابلس»، و«أسعار الجنوب». والقائمة يمكن أن تكون:</p>
+<ul>
+<li>سعرًا ثابتًا لأصناف محددة.</li>
+<li>نسبة زيادة أو خصم على فئة كاملة.</li>
+<li>سعرًا مختلفًا حسب الكمية للبيع بالجملة.</li>
+</ul>
+<h2>نقطة بيع لكل فرع</h2>
+<p>لكل فرع نقطة بيع مستقلة في الإعدادات، ولكل واحدة:</p>
+<ul>
+<li><b>المخزن:</b> نوع العملية الذي يُنقص الكمية من مخزن الفرع لا من الرئيسي.</li>
+<li><b>قائمة الأسعار:</b> قائمة الفرع هي الافتراضية، فلا يختار الكاشير السعر بنفسه.</li>
+<li><b>طرق الدفع:</b> نقدًا في خزينة الفرع، وبطاقة على حساب مصرف الفرع.</li>
+<li><b>الموظفون:</b> كاشيرية الفرع فقط هم من يدخلون إلى نقطة بيعه.</li>
+</ul>
+<h2>خزينة كل فرع</h2>
+<p>أنشئ دفتر نقدية (Cash Journal) لكل فرع. فيظهر رصيد كل خزينة منفصلًا، ويعرف المحاسب كم نقدًا في كل فرع، ومتى سُلّم إلى المصرف.</p>
+<h2>تحديث الأسعار</h2>
+<p>حين يتغير سعر المورد أو الصرف، أعدّل قائمة الأسعار لا الأصناف واحدًا واحدًا. ويمكن أن تحمل القائمة تاريخ بداية ونهاية، فيبدأ السعر الجديد في يوم محدد في كل الفروع معًا.</p>
+<h2>أخطاء شائعة</h2>
+<ul>
+<li>صنف مكرر لكل مدينة، فلا يُعرف المخزون الحقيقي للصنف.</li>
+<li>نقطة بيع الفرع مربوطة بالمخزن الرئيسي، فتظهر الكميات في المكان الخطأ.</li>
+<li>خزينة واحدة لكل الفروع، فلا يُعرف أين النقد.</li>
+</ul>
+</div>
+<aside class="cta"><h2>تجهّز أودو لنشاطك؟</h2><p>أخبرني بنوع نشاطك وعدد فروعك، وسأخبرك بما يحتاجه الإعداد وما لا يحتاجه.</p>
+<p class="go"><a class="main" href="https://wa.me/218918326171">راسلني على واتساب</a><a href="../hire.html">طرق العمل معي</a></p></aside>
+</article>
+<nav class="pn" aria-label="مقالات أخرى"><a class="p" href="odoo-equipment-rental-maintenance.html"><small>السابقة</small>أودو لتأجير المعدات: الصيانة الدورية والإيجار الشهري</a><a class="n" href="odoo-accounting-libya.html"><small>التالية</small>أودو للمحاسبة في ليبيا: الدينار والخزائن وتسوية المصرف</a></nav>
+</main>
+<footer><p>محمد أبوحصان، مبرمج ومدير تقنية في طرابلس. أعمل على أودو 17 يوميًا، وأكتب له وحدات خاصة.</p>
+<p class="tm">Odoo علامة تجارية لشركة Odoo S.A. وهذه المقالات شخصية ولا تمثل الشركة.</p></footer>
+</body></html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الانتقال إلى أودو: نقل البيانات من Excel والنظام القديم | محمد أبوحصان</title>
+<link rel="canonical" href="https://devmohamedali.github.io/ar/articles/odoo-data-migration.html">
+<meta name="description" content="بأي ترتيب تُنقل الأصناف والعملاء والأرصدة إلى أودو، وكيف تتأكد أن الأرقام وصلت صحيحة.">
+<meta name="author" content="Mohammed Abuhsan">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Mohammed Abuhsan">
+<meta property="og:locale" content="ar_LY">
+<meta property="og:url" content="https://devmohamedali.github.io/ar/articles/odoo-data-migration.html">
+<meta property="og:title" content="الانتقال إلى أودو: نقل البيانات من Excel والنظام القديم">
+<meta property="og:description" content="بأي ترتيب تُنقل الأصناف والعملاء والأرصدة إلى أودو، وكيف تتأكد أن الأرقام وصلت صحيحة.">
+<meta property="og:image" content="https://devmohamedali.github.io/img/articles/odoo-data-migration.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F1B1D">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../fonts/plexar4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/article.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"ar","headline":"الانتقال إلى أودو: نقل البيانات من Excel والنظام القديم","description":"بأي ترتيب تُنقل الأصناف والعملاء والأرصدة إلى أودو، وكيف تتأكد أن الأرقام وصلت صحيحة.","datePublished":"2026-12-22","image":"https://devmohamedali.github.io/img/articles/odoo-data-migration.jpg","url":"https://devmohamedali.github.io/ar/articles/odoo-data-migration.html","author":{"@type":"Person","@id":"https://devmohamedali.github.io/#me","name":"محمد أبوحصان"}}</script>
+</head><body>
+<div class="top"><a class="me" href="../">محمد أبوحصان</a><nav aria-label="القائمة"><a href="./">المقالات</a><a href="../hire.html">اعمل معي</a><a class="call" href="https://wa.me/218918326171">راسلني على واتساب</a></nav></div>
+<main><article>
+<header><a class="kind" href="./#start">سلسلة أودو: البداية</a><h1>الانتقال إلى أودو: نقل البيانات من Excel والنظام القديم</h1>
+<p class="lead">بأي ترتيب تُنقل الأصناف والعملاء والأرصدة إلى أودو، وكيف تتأكد أن الأرقام وصلت صحيحة.</p><p class="meta"><time datetime="2026-12-22">22 ديسمبر 2026</time>، قراءة 3 دقائق</p></header>
+<div class="by"><img src="../../img/me.webp" width="96" height="96" alt="" loading="lazy"><p><b>محمد أبوحصان</b><span>مبرمج ومدير تقنية في طرابلس. يعمل على أودو 17 يوميًا ويكتب له وحدات خاصة.</span></p></div>
+<div class="text">
+<p>أصعب يوم في تشغيل أودو ليس يوم التدريب، بل يوم نقل البيانات. إذا وصلت الأرقام خطأ، يبدأ النظام الجديد بعدم الثقة، ويعود الموظفون إلى الملف القديم.</p>
+<figure class="fig"><svg viewBox="0 0 400 378" role="img" aria-label="ترتيب نقل البيانات إلى أودو"><defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ahd"/></marker></defs><rect x="40" y="8" width="320" height="56" rx="10" class="bx"/><text x="200.0" y="27.0" class="t1">الفئات والوحدات</text><text x="200.0" y="49.0" class="t2">أولًا</text><path d="M200 66L200 82" class="ar" marker-end="url(#ah)"/><rect x="40" y="84" width="320" height="56" rx="10" class="bx"/><text x="200.0" y="103.0" class="t1">الأصناف</text><text x="200.0" y="125.0" class="t2">بمعرّف خارجي</text><path d="M200 142L200 158" class="ar" marker-end="url(#ah)"/><rect x="40" y="160" width="320" height="56" rx="10" class="bx"/><text x="200.0" y="179.0" class="t1">العملاء والموردون</text><text x="200.0" y="201.0" class="t2">بعد التنظيف</text><path d="M200 218L200 234" class="ar" marker-end="url(#ah)"/><rect x="40" y="236" width="320" height="56" rx="10" class="bx"/><text x="200.0" y="255.0" class="t1">المخزون الافتتاحي</text><text x="200.0" y="277.0" class="t2">من جرد فعلي</text><path d="M200 294L200 310" class="ar" marker-end="url(#ah)"/><rect x="40" y="312" width="320" height="56" rx="10" class="bx acc"/><text x="200.0" y="331.0" class="t1">الأرصدة المالية</text><text x="200.0" y="353.0" class="t2">قيد افتتاحي واحد</text></svg><figcaption>ترتيب نقل البيانات إلى أودو</figcaption></figure>
+<h2>الاستيراد في أودو</h2>
+<p>أغلب الشاشات في أودو تقبل الاستيراد من ملف Excel أو CSV: تفتح القائمة، وتختار الاستيراد، وتربط أعمدة الملف بحقول أودو. ويمكن تجربة الاستيراد قبل تنفيذه، فيُظهر أودو الأخطاء دون أن يحفظ شيئًا.</p>
+<h2>الترتيب مهم</h2>
+<p>البيانات تعتمد على بعضها، فأنقلها بهذا الترتيب:</p>
+<ul>
+<li><b>فئات الأصناف ووحدات القياس.</b></li>
+<li><b>الأصناف:</b> الاسم، والباركود، والفئة، والسعر، والتكلفة.</li>
+<li><b>العملاء والموردون:</b> الأسماء، والهواتف، والعناوين.</li>
+<li><b>أرصدة المخزون الافتتاحية:</b> من جرد فعلي، بالموقع إذا كانت المواقع مفعّلة.</li>
+<li><b>الأرصدة المالية الافتتاحية:</b> الخزائن، والمصارف، وديون العملاء، وديون الموردين، بقيد افتتاحي واحد يتفق عليه مع المحاسب.</li>
+</ul>
+<h2>نظّف قبل أن تنقل</h2>
+<p>في الملفات القديمة دائمًا: أصناف مكررة بأسماء مختلفة، وعملاء بلا هاتف، وأسعار قديمة. أراجع الملف مع صاحب العمل قبل الاستيراد، وأحذف ما لم يُستعمل منذ سنة. البيانات التي لا تُنقل لا تضيع، تبقى في الملف القديم للرجوع إليها.</p>
+<h2>المعرّف الخارجي</h2>
+<p>أضع لكل صنف وعميل معرّفًا ثابتًا في عمود خاص (External ID)، مثل رقمه في النظام القديم. فإذا احتجت إلى تصحيح واستيراد الملف مرة ثانية، يُحدّث أودو السجلات الموجودة بدل أن ينشئ نسخًا مكررة.</p>
+<h2>التأكد من الأرقام</h2>
+<p>بعد النقل أقارن ثلاثة أرقام بين النظامين: عدد الأصناف، وقيمة المخزون، ومجموع ديون العملاء. إذا تطابقت، نبدأ. وإذا لم تتطابق، نعرف أين نبحث قبل أول بيعة.</p>
+<h2>يوم الانتقال</h2>
+<p>أختار يومًا هادئًا، وأوقف الإدخال في النظام القديم من ساعة محددة، ثم أنقل الأرصدة النهائية. ويبقى النظام القديم للقراءة فقط، لا للإدخال.</p>
+<h2>أخطاء شائعة</h2>
+<ul>
+<li>نقل كل شيء دون تنظيف، ثم البحث عن الصنف الصحيح بين ثلاثة متشابهة.</li>
+<li>استيراد بلا معرّف خارجي، فيتضاعف كل شيء عند الإعادة.</li>
+<li>العمل في النظامين معًا لأسابيع.</li>
+</ul>
+</div>
+<aside class="cta"><h2>تجهّز أودو لنشاطك؟</h2><p>أخبرني بنوع نشاطك وعدد فروعك، وسأخبرك بما يحتاجه الإعداد وما لا يحتاجه.</p>
+<p class="go"><a class="main" href="https://wa.me/218918326171">راسلني على واتساب</a><a href="../hire.html">طرق العمل معي</a></p></aside>
+</article>
+<nav class="pn" aria-label="مقالات أخرى"><a class="p" href="odoo-intercompany-consolidation.html"><small>السابقة</small>أودو للشركات المتعددة: البيع بين الشركات والتقارير المجمعة</a></nav>
+</main>
+<footer><p>محمد أبوحصان، مبرمج ومدير تقنية في طرابلس. أعمل على أودو 17 يوميًا، وأكتب له وحدات خاصة.</p>
+<p class="tm">Odoo علامة تجارية لشركة Odoo S.A. وهذه المقالات شخصية ولا تمثل الشركة.</p></footer>
+</body></html>
