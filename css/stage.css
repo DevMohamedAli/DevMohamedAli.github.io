@@ -1,0 +1,52 @@
+/* stage.css: the moving background, 3D depth and scroll effects. Pairs with js/stage.js. */
+
+/* the page colour moves to <html> so the background layer shows through */
+html{background:var(--bg)}
+body{background:transparent}
+/* bands become slightly see-through so the background is felt, not seen */
+.body{background:color-mix(in srgb,var(--sec) 82%,transparent)}
+footer{background:color-mix(in srgb,var(--foot) 88%,transparent)}
+
+#stage{position:fixed;inset:0;width:100vw;height:100vh;height:100lvh;z-index:-1;pointer-events:none;overflow:visible}
+#stage .cd text{font:500 13px Slip,ui-monospace,monospace;fill:var(--soft);text-anchor:middle;dominant-baseline:central}
+#stage .lg{filter:saturate(.55)}
+#stage .ln{stroke:var(--acc);stroke-width:.6;opacity:.2;fill:none}
+#stage .hot{stroke:var(--acc);stroke-width:.9;opacity:.38;fill:none;stroke-dasharray:2 5}
+#stage .pk{fill:var(--acc);opacity:.7}
+#stage .ring{fill:none;stroke:var(--acc);stroke-width:1.2;opacity:0}
+
+/* 3D: things you press stand off the page */
+.d3{transform:perspective(700px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .3s;}
+.d3.tilt{transition:transform .08s linear,box-shadow .3s;will-change:transform}
+
+/* buttons: a raised key with an edge, pressed down when clicked */
+.go .main,.top .call,.send{position:relative;box-shadow:0 3px 0 #7d6434,0 10px 18px -10px #000;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .2s,background .2s}
+.go .main.tilt,.top .call.tilt,.send.tilt{box-shadow:0 5px 0 #7d6434,0 16px 24px -12px #000}
+.go .main:active,.top .call:active,.send:active{box-shadow:0 1px 0 #7d6434,0 4px 8px -6px #000;translate:0 2px}
+.go .main::after,.top .call::after,.send::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),rgb(255 255 255/.35),transparent 55%);opacity:0;transition:opacity .3s}
+.go .main.tilt::after,.top .call.tilt::after,.send.tilt::after{opacity:1}
+.go a:not(.main),.copy,.save{display:inline-block}
+
+/* photo cards lift toward you while tilted */
+.say-hi img.d3{box-shadow:0 0 0 1px var(--line),0 24px 48px -28px #000}
+.say-hi img.tilt,.strip a.tilt img,.two img.tilt{box-shadow:0 0 0 1px var(--acc),0 30px 50px -24px #000}
+.strip a{display:block}
+.acts button.tilt,.pick span.tilt{box-shadow:0 0 0 1px var(--acc)}
+
+/* scroll: a gold line under the top bar shows how far you are */
+@supports (animation-timeline: scroll()){
+  .top::after{content:"";position:absolute;inset-inline:0;bottom:-1px;height:2px;background:var(--acc);
+    transform-origin:var(--from,left);transform:scaleX(0);animation:readbar linear both;animation-timeline:scroll(root)}
+  :lang(ar) .top::after{--from:right}
+  @keyframes readbar{to{transform:scaleX(1)}}
+
+  /* big photos settle from a slight 3D angle as they scroll in */
+  .prod>img,.desk .wide img,.sea img,.life img,.past figure img{animation:settle linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
+  @keyframes settle{from{transform:perspective(900px) rotateX(14deg) scale(.94);opacity:.35}to{transform:none;opacity:1}}
+}
+
+@media (prefers-reduced-motion: reduce){
+  .d3,.d3.tilt{transform:none;transition:none}
+  .top::after,.prod>img,.desk .wide img,.sea img,.life img,.past figure img{animation:none!important;transform:none;opacity:1}
+}
