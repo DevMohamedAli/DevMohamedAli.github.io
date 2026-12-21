@@ -168,7 +168,7 @@
 
   // 3D tilt on buttons and photo cards
   if (still) return;
-  const TILT = '.go a, .top .call, .send, .copy, .save, .say-hi img, .strip a, .two img, .pick span, .acts button';
+  const TILT = '.go a, .main, .price, .top .call, .send, .copy, .save, .say-hi img, .strip a, .two img, .pick span, .acts button';
   const max = 9;
   function tilt(el, x, y) {
     const r = el.getBoundingClientRect();

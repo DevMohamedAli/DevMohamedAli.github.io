@@ -40,7 +40,7 @@ h1{font-size:clamp(2.4rem,5vw,4.8rem);max-width:12em}
 .price li{padding-top:.55rem;border-top:1px solid var(--line)}
 .price .x{font:400 .95rem Slip,monospace;color:var(--soft);margin-top:1.2rem}
 section{padding:clamp(3rem,7vw,6rem) var(--edge)}
-section:nth-of-type(even){background:var(--sec)}
+section:nth-of-type(even){background:color-mix(in srgb,var(--sec) 82%,transparent)}
 h2{font-size:clamp(2rem,3.8vw,3.4rem);max-width:16em}
 .lead{color:var(--soft);font-size:1.12rem;max-width:40rem;margin-top:1rem}
 .rows{display:grid;gap:0;margin-top:2.2rem;max-width:62rem}
@@ -58,7 +58,7 @@ footer h2{max-width:14em}footer p{max-width:38rem;margin-top:1rem;font-size:1.15
 footer .go a{font-weight:700}footer .main{background:var(--footink);color:var(--foot)}footer .main:hover{background:var(--bg);color:var(--ink)}
 @media (max-width:760px){.hero,.rows>div{grid-template-columns:1fr}ol.steps{grid-template-columns:1fr}.top nav .xs{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style></head>
+</style><link rel="stylesheet" href="css/stage.css"></head>
 <body>
 <div class="top"><b><a href="./">Mohammed Abuhsan</a> <span class="nm" lang="ar" dir="rtl">محمد أبوحصان</span></b><nav aria-label="Main"><a class="xs" href="#what">What I do</a><a class="xs" href="#promise">Guarantees</a><a href="./">Portfolio</a><a class="call" href="#contact">Book a call</a><a class="lang" href="ar/hire.html" lang="ar" hreflang="ar">العربية</a></nav></div>
 
@@ -125,4 +125,5 @@ footer .go a{font-weight:700}footer .main{background:var(--footink);color:var(--
 <p>I reply within one working day. Contracts and invoices are in my own name.</p>
 <div class="go"><a class="main" href="mailto:muhammedabohsan@gmail.com?subject=Monthly%20package">Email me</a><a href="https://wa.me/218918326171">WhatsApp +218 91 832 6171</a></div>
 </footer>
+<script src="js/stage.js" defer></script>
 </body></html>
