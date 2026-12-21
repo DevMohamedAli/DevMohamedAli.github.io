@@ -16,7 +16,7 @@ try{if(!localStorage.lang&&(Intl.DateTimeFormat().resolvedOptions().timeZone==='
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://devmohamedali.github.io/">
 <meta property="og:title" content="Mohammed Abuhsan, full-stack and Odoo developer in Tripoli, Libya">
-<meta property="og:description" content="Try to break my shop: cut the internet, or try to pay less.">
+<meta property="og:description" content="Online stores, payments, point of sale and Odoo modules, built in Tripoli, Libya.">
 <meta property="og:image" content="https://devmohamedali.github.io/img/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -178,28 +178,9 @@ pre{margin-top:1.2rem;background:var(--accink);border-radius:.8rem;padding:1.1re
 <p>I am <b>Mohammed Abuhsan</b>, a full-stack developer and IT manager in Tripoli, Libya. The internet drops here and payments need checking, so I build for that from the first day.</p>
 <p class="now">Now IT manager for a holding group in Tripoli. Before that, secure internal systems at the Ministry of Interior. 45,000 people follow my page.</p>
 <p class="ar" lang="ar" dir="rtl">نبرمج متاجر إلكترونية وأنظمة مبيعات ومخزون، ونربطها بالدفع الإلكتروني ومع أودو.</p>
-<p class="go"><a class="main" href="https://wa.me/218918326171">Message me on WhatsApp</a><a href="#try">Try to break my shop</a></p>
+<p class="go"><a class="main" href="https://wa.me/218918326171">Message me on WhatsApp</a></p>
 <a class="marks" href="#code" aria-label="What I write in: Laravel, PHP, Node.js, TypeScript, Angular, React, Flutter, PostgreSQL, Docker, Odoo"><svg class="ic" aria-hidden="true"><use href="img/logos.svg#laravel"/></svg><svg class="ic" aria-hidden="true"><use href="img/logos.svg#php"/></svg><svg class="ic" aria-hidden="true"><use href="img/logos.svg#nodedotjs"/></svg><svg class="ic" aria-hidden="true"><use href="img/logos.svg#typescript"/></svg><svg class="ic" aria-hidden="true"><use href="img/logos.svg#angular"/></svg><svg class="ic" aria-hidden="true"><use href="img/logos.svg#react"/></svg><svg class="ic" aria-hidden="true"><use href="img/logos.svg#flutter"/></svg><svg class="ic" aria-hidden="true"><use href="img/logos.svg#postgresql"/></svg><svg class="ic" aria-hidden="true"><use href="img/logos.svg#docker"/></svg><svg class="ic wide" viewBox="0 7 24 10" aria-hidden="true"><use width="24" height="24" href="img/logos.svg#odoo"/></svg></a></div>
 <img src="img/me.webp" width="900" height="1268" alt="Mohammed Abuhsan"></div>
-<h2 id="try">Try to break my shop</h2>
-<p class="lead">One customer, one order of 75 dinars. Press a button and watch where the order goes.</p>
-<div class="shop">
-<div class="till" id="till">
-<div class="acts"><button id="cut"><b id="cutT">Cut the internet and sell</b><span id="cutS">The customer is here and the line is down.</span></button>
-<button id="cheat"><b>Pay 1 dinar, claim 75</b><span>The browser says the order is paid.</span></button>
-<button id="card"><b>Pay the full price by card</b><span>The normal way, from start to finish.</span></button></div>
-<div class="see"><svg class="map" viewBox="0 0 420 170" role="img" aria-label="The shop is connected to the server. The server talks to the bank and to Odoo.">
-<path class="cut-a" d="M112 85H146"/><path class="cut-b" d="M150 85H184"/><path d="M272 78C296 70 292 38 314 34"/><path d="M272 92C296 100 292 132 314 136"/>
-<g id="nT"><rect x="14" y="60" width="98" height="50" rx="9"/><text x="63" y="90">Shop</text></g>
-<g id="nS"><rect x="184" y="60" width="88" height="50" rx="9"/><text x="228" y="90">Server</text></g>
-<g id="nG"><rect x="314" y="10" width="96" height="48" rx="9"/><text x="362" y="39">Bank</text></g>
-<g id="nB"><rect x="314" y="112" width="96" height="48" rx="9"/><text x="362" y="141">Odoo</text></g>
-<circle id="dot" r="7"/></svg>
-<p class="say" id="say" role="status">The shop is open and the internet is on.</p></div>
-</div>
-<div class="slip"><h3 lang="ar" dir="rtl">دكان أبوحصان</h3><p class="sub">Abuhsan’s shop, Tripoli</p><ol id="slip"></ol></div>
-</div>
-<p class="note">A small simulation in your browser with an example price. No real payments.</p>
 </header>
 <main class="body">
 <h2>What I build and look after</h2>
@@ -332,19 +313,8 @@ orderRouter.post(<i>'/orders'</i>, limit,
 <a class="save" href="Mohammed-Abuhsan.vcf" download>Save my contact</a></footer>
 <dialog id="view" aria-label="Photo"><button id="shut" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button><img id="big" alt=""><div class="cap"><p id="cap" aria-live="polite"></p><button data-d="-1" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button><button data-d="1" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div></dialog>
 <script>
-const $=i=>document.getElementById(i);let on=true,n=0,held=null,busy=false;
-const still=matchMedia('(prefers-reduced-motion:reduce)').matches,wait=t=>new Promise(r=>setTimeout(r,t)),say=t=>$('say').textContent=t;
-const at={T:[112,85],S:[228,85],Sl:[184,85],Sr:[272,85],G:[314,34],B:[314,136]};
-const go=async(from,to,bad)=>{const d=$('dot'),[a,b]=[at[from],at[to]],N=$('n'+to[0]);d.classList.toggle('no',!!bad);N.classList.toggle('no',!!bad);
- if(still)await wait(250);else{await d.animate([{transform:`translate(${a[0]}px,${a[1]}px)`,opacity:1},{transform:`translate(${b[0]}px,${b[1]}px)`,opacity:1}],{duration:480,easing:'ease-in-out'}).finished}
- N.classList.add('hot');setTimeout(()=>N.classList.remove('hot','no'),800)};
-const draw=()=>{$('till').classList.toggle('off',!on);$('cutT').textContent=on?'Cut the internet and sell':'Turn the internet back on';$('cutS').textContent=on?'The customer is here and the line is down.':'One paid order is waiting in the shop.';$('cut').disabled=busy;$('card').disabled=$('cheat').disabled=busy||!on};
-const run=async f=>{const el=document.activeElement;busy=true;draw();await f();busy=false;draw();if(document.activeElement===document.body&&el&&!el.disabled)el.focus({preventScroll:true})};
-const line=(name,price,note,cls)=>{const l=document.createElement('li');l.className=cls||'';for(const[t,x]of[['span',name],['span',price],['small',note]]){const e=document.createElement(t);e.textContent=x;l.append(e)}$('slip').prepend(l);while($('slip').children.length>6)$('slip').lastChild.remove();return l};
-$('cut').onclick=()=>run(async()=>{if(on){on=false;draw();say('The line is down.');await wait(700);held=line(`Order ${++n}`,'75','Paid in cash. Waiting for internet.','wait');return say('The shop still sold. The order is safe on the shop’s own computer.')}
- on=true;draw();say('The line is back. Sending the order.');await go('T','Sl');await go('Sr','B');held.className='';held.lastChild.textContent='Paid in cash. Now in Odoo.';say('The order is in Odoo. Nothing lost, nothing counted twice.')});
-$('card').onclick=()=>run(async()=>{const i=++n;say('The server asks the bank how much was really paid.');await go('T','Sl');await go('Sr','G');await wait(350);await go('G','Sr');await go('Sr','B');line(`Order ${i}`,'75','Card. The bank confirmed it.');say('The bank confirmed 75 dinars. The order is accepted and goes to Odoo.')});
-$('cheat').onclick=()=>run(async()=>{const i=++n;say('The browser claims 75 dinars. The server asks the bank.');await go('T','Sl');await go('Sr','G');await wait(350);await go('G','Sr',1);await go('Sl','T',1);line(`Order ${i}`,'0','Refused. The bank received 1.','no');say('Nice try. The bank received 1 dinar, so the order is refused.')});
+const $=i=>document.getElementById(i);
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const rtl=document.dir==='rtl'?-1:1;document.querySelector('.lang').onclick=e=>{try{localStorage.lang=e.currentTarget.dataset.lang}catch{}};
 document.querySelectorAll('.mv button').forEach(b=>b.onclick=()=>{const s=b.closest('.set').querySelector('.strip');s.scrollBy({left:rtl*b.dataset.d*s.clientWidth*.8,behavior:still?'auto':'smooth'})});
 // Stories open one by one on their date, then stay.
@@ -360,7 +330,7 @@ $('view').onclick=e=>{const b=e.target.closest('[data-d]');if(b)show(cur+ +b.dat
 $('view').onkeydown=e=>{if(e.key==='ArrowRight')show(cur+rtl);if(e.key==='ArrowLeft')show(cur-rtl)};
 let tx=0;$('big').ontouchstart=e=>tx=e.touches[0].clientX;$('big').ontouchend=e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>45)show(cur+(d<0?rtl:-rtl))};
 document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.v);b.textContent='Copied'}catch{b.textContent='Could not copy'}const l=b.ariaLabel;b.ariaLabel=b.textContent;setTimeout(()=>{b.textContent='Copy';b.ariaLabel=l},1600)});
-line('Welcome','','Your orders print here.');draw();
+
 // Contact form: the message waits on this device until the server says it is saved.
 const DESK='',ask=$('ask'),box={get(){try{return JSON.parse(localStorage.ask||'null')}catch{return null}},set(m){try{m?localStorage.ask=JSON.stringify(m):delete localStorage.ask}catch{}}};
 const tell=t=>$('askE').textContent=t;let sending=false;
