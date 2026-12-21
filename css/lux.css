@@ -1,0 +1,172 @@
+/* lux.css: one layer for colour, type scale and size limits.
+   Loaded after each page's own <style>, so it overrides without touching page logic.
+   Standards followed:
+   - Contrast: WCAG 2.2 AA (body text >= 4.5:1, large text >= 3:1).
+   - Touch targets: >= 44px (WCAG 2.5.5 / Apple HIG).
+   - Type: modular scale 1.25 (major third), body line length <= ~70 characters.
+   - Size discipline: no image or block taller than about half a screen. */
+
+:root{
+  /* palette: Sabratha stone and Tripoli harbour at night */
+  --bg:#0F1B1D;        /* page */
+  --sec:#122225;       /* alternate band */
+  --panel:#182B2F;     /* raised surfaces */
+  --key:#21383C;       /* controls */
+  --line:#2D4448;      /* hairlines */
+  --ink:#EEE7DB;       /* ivory text      (14.6:1 on --bg) */
+  --soft:#A9B7B3;      /* secondary text  (8.1:1 on --bg)  */
+  --pi:#EEE7DB;
+  --acc:#C9A66B;       /* sandstone accent (7.9:1 on --bg) */
+  --accink:#1B1408;    /* text on accent */
+  --bad:#D0573F;--badsoft:#F2A08F;
+  --foot:#152629;--footink:#EEE7DB;
+
+  /* type scale, major third */
+  --t-0:.875rem;--t1:1rem;--t2:1.125rem;--t3:1.25rem;--t4:1.563rem;--t5:clamp(1.6rem,2.6vw,2.15rem);--t6:clamp(1.85rem,3.4vw,2.75rem);
+
+  /* spacing on an 8px grid */
+  --s1:.5rem;--s2:1rem;--s3:1.5rem;--s4:2rem;--s5:3rem;--s6:clamp(2.5rem,5vw,4.5rem);
+
+  /* content width: wide screens keep a centred column instead of edge-to-edge */
+  --edge:max(clamp(1.1rem,4.5vw,3rem),calc((100vw - 70rem)/2));
+  --r-s:.45rem;--r-m:.7rem;--r-l:1rem;
+}
+
+body{font-size:var(--t1);line-height:1.8;background:var(--bg);color:var(--ink)}
+:lang(en) body,body:lang(en){line-height:1.65}
+::selection{background:var(--acc);color:var(--accink)}
+a:hover{text-decoration-thickness:2px}
+
+/* headings: lighter and smaller, so the page reads as a whole */
+h1,h2,h3{font-weight:600;letter-spacing:0;line-height:1.3}
+h1{font-size:var(--t6);max-width:16em}
+h2{font-size:var(--t5)}
+.h2b{font-size:var(--t4)}
+h3,.bar h3,.ver h3,.prod h3,.life h2{font-size:var(--t3)}
+.prod h3{font-size:var(--t4)}
+.life h2{font-size:var(--t5)}
+
+/* paragraphs keep a readable measure */
+p{max-width:38rem}
+.lead,.say-hi p,.what,.one p,.ver p,.life p,footer>p{font-size:var(--t2)}
+.say-hi p.now,.note,figcaption,.strip span,.t2{font-size:var(--t-0)}
+
+/* top bar */
+.top{background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);padding-block:.6rem}
+.top b{font-size:var(--t2)}
+.top nav{font-size:var(--t-0);gap:.2rem 1.2rem}
+.top nav a{text-decoration:none;color:var(--soft);padding-block:.7rem}
+.top nav a:hover{color:var(--ink)}
+.top .call{background:var(--acc);color:var(--accink);padding:.55rem 1rem;border-radius:var(--r-s);min-height:2.75rem;display:inline-flex;align-items:center}
+.top .call:hover{background:var(--ink)}
+
+/* hero: photo is a portrait, not a wall */
+.hero{padding:var(--s5) var(--edge) var(--s6)}
+.say-hi{gap:var(--s4) clamp(2rem,5vw,4rem)}
+.say-hi img{width:clamp(9rem,24vw,18rem);border-radius:var(--r-m);box-shadow:0 0 0 1px var(--line),0 24px 48px -28px #000}
+.say-hi p{margin-top:var(--s2)}
+.go .main,.send{background:var(--acc);color:var(--accink);border-radius:var(--r-s);padding:.75rem 1.25rem;min-height:2.75rem}
+.go .main:hover{background:var(--ink)}
+.marks{gap:.7rem 1rem;margin-top:var(--s3)}.marks .ic{width:1.5rem;height:1.5rem}.marks .wide{width:2.8rem}
+
+/* bands and section rhythm */
+.body,.past,.life,footer{padding-block:var(--s6)}
+.wall{padding-bottom:var(--s6)}
+.desk{padding-top:var(--s6)}
+#try,.hood,.odoo,.own{margin-top:var(--s6)}
+.h2b{margin-top:var(--s5)}
+.set{margin-top:var(--s4)}
+.two{margin-top:var(--s4);gap:var(--s4)}
+.prod{margin-top:var(--s4)}
+
+/* the shop simulation */
+.shop{margin-top:var(--s4)}
+.till{border-radius:var(--r-l);box-shadow:inset 0 0 0 1px var(--line)}
+.acts button{padding:.75rem 1rem;border-radius:var(--r-m);min-height:2.75rem}
+.acts b{font-size:var(--t1)}.acts span{font-size:var(--t-0)}
+.say{font-size:var(--t1)}
+.slip{min-height:16rem;font-size:.85rem}
+
+/* code and stack */
+.kit{gap:var(--s4) clamp(1.5rem,4vw,3rem);margin-top:var(--s3)}
+.kit h3{font-size:var(--t-0);color:var(--acc);font-weight:600;margin-bottom:.6rem}
+.kit span{font-size:var(--t1);font-weight:500}.kit .ic{width:1.4rem;height:1.4rem}
+.pick span{padding:.6rem 1rem;border-radius:var(--r-s);min-height:2.75rem;display:flex;align-items:center}
+.pick :checked+span{background:var(--acc);color:var(--accink)}
+.one>svg{max-height:22rem}
+pre{background:#0A1315;color:#D9D2C4;border-radius:var(--r-m);box-shadow:inset 0 0 0 1px var(--line)}
+pre b{color:var(--acc)}pre i{color:#9CC7B5}
+.one rect.wall,.one rect.room{stroke:var(--acc)}.one .lbl{fill:var(--acc)}
+
+/* Odoo: two quiet panels instead of a blue block */
+.ver{border-radius:var(--r-l);box-shadow:inset 0 0 0 1px var(--line);margin-top:var(--s3)}
+.ver>div{padding:clamp(1.2rem,2.6vw,2rem)}
+.ver>div+div{background:var(--key);color:var(--ink);box-shadow:inset 0 2px 0 var(--acc)}
+
+/* products: screenshots stay inside half a screen */
+.prod img{max-height:min(22rem,52vh);object-fit:cover;object-position:top;border-radius:var(--r-m)}
+.two img{max-height:min(16rem,40vh)}
+
+/* LIBOS Desk */
+.desk .wide img{max-width:52rem;max-height:min(30rem,58vh);object-fit:contain;object-position:50% 0;border-radius:var(--r-m)}
+.desk .strip{--h:clamp(11rem,15vw,13rem)}
+.desk .strip img{height:var(--h);aspect-ratio:auto;object-fit:cover}
+
+/* photo rows: a row is a glance, not a wall */
+.strip{--h:clamp(10rem,14vw,12.5rem);gap:.75rem}
+.strip img{border-radius:var(--r-m)}
+.strip a{max-width:70vw}
+.strip span{max-width:18rem;margin-top:.5rem}
+.strip b,figcaption b,#cap b{font-size:var(--t-0)}
+.wall .duo{gap:var(--s3);margin-top:var(--s3)}
+.wide img,.wide video{max-height:min(20rem,46vh)}
+.mv button{width:2.75rem;height:2.75rem;background:var(--key)}
+.mv button:not(:disabled):hover{background:var(--acc);color:var(--accink)}
+
+/* stories: phone-sized cards, smaller */
+.reel{--h:clamp(15rem,20vw,18rem)}
+
+/* experience */
+.past li{grid-template-columns:7rem minmax(0,1fr);gap:var(--s2)}
+.past li span{font-size:var(--t-0);padding-top:.15rem}
+.past figure img{max-height:min(22rem,48vh);object-fit:cover;object-position:50% 20%}
+.past>div:first-child{max-width:22rem}
+
+/* harbour and life */
+.sea img{height:min(30vw,20rem);min-height:10rem}
+.life img{max-height:min(24rem,50vh);object-fit:cover;object-position:50% 30%}
+
+/* contact: same calm band, accent only on the rule */
+footer{background:var(--foot);color:var(--footink);box-shadow:inset 0 2px 0 var(--acc)}
+footer :focus-visible{outline-color:var(--acc)}
+.reach{margin-top:var(--s4)}
+.reach div{border-top:1px solid var(--line)}
+.reach dd{font-size:var(--t2);font-weight:600}
+.copy,.save{border-color:var(--acc);color:var(--acc);border-radius:var(--r-s);min-height:2.75rem}
+.copy:hover,.save:hover{background:var(--acc);color:var(--accink)}
+#ask input,#ask textarea{background:#F6F2EA;color:#122225;border-radius:var(--r-s)}
+#askE,#askOk{background:var(--key);color:var(--ink)}
+.send{border:0}.send:hover{background:var(--ink);color:var(--accink)}
+
+dialog::backdrop{background:rgb(8 15 16/.97)}
+
+/* phones: everything a section needs fits in one or two thumbs of scrolling */
+@media (max-width:560px){
+  .top nav{font-size:.8rem;gap:.1rem .8rem}
+  .hero{padding-top:var(--s3)}
+  .say-hi{gap:var(--s3)}
+  .say-hi img{width:min(46vw,11rem);aspect-ratio:4/5;justify-self:center}
+  .top .call{padding:.4rem .8rem}
+  h1{font-size:1.75rem}
+  h2{font-size:1.5rem}
+  .strip{--h:9.5rem}
+  .desk .strip{--h:10rem}
+  .reel{--h:14rem}
+  .prod img{max-height:15rem}
+  .two img{max-height:12rem}
+  .desk .wide img{max-height:15rem}
+  .sea img{height:11rem}
+  .life img,.past figure img{max-height:16rem}
+  .one>svg{max-height:14rem}
+  .past li{grid-template-columns:1fr}
+}
