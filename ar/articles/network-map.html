@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خريطة الشبكة: كيف تعرف ما هو موصول بماذا | محمد أبوحصان</title>
+<link rel="canonical" href="https://devmohamedali.github.io/ar/articles/network-map.html">
+<meta name="description" content="خطوات رسم شبكة شركة أو فندق من السويتشات نفسها، مع تجربة على شبكة وهمية فيها 7 أجهزة شبكة و8 شبكات VLAN.">
+<meta name="author" content="Mohammed Abuhsan">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Mohammed Abuhsan">
+<meta property="og:locale" content="ar_LY">
+<meta property="og:url" content="https://devmohamedali.github.io/ar/articles/network-map.html">
+<meta property="og:title" content="خريطة الشبكة: كيف تعرف ما هو موصول بماذا">
+<meta property="og:description" content="خطوات رسم شبكة شركة أو فندق من السويتشات نفسها، مع تجربة على شبكة وهمية فيها 7 أجهزة شبكة و8 شبكات VLAN.">
+<meta property="og:image" content="https://devmohamedali.github.io/img/articles/network-map.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0F1B1D">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../fonts/cairo4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../css/article.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","inLanguage":"ar","headline":"خريطة الشبكة: كيف تعرف ما هو موصول بماذا","description":"خطوات رسم شبكة شركة أو فندق من السويتشات نفسها، مع تجربة على شبكة وهمية فيها 7 أجهزة شبكة و8 شبكات VLAN.","datePublished":"2026-12-28","image":"https://devmohamedali.github.io/img/articles/network-map.jpg","url":"https://devmohamedali.github.io/ar/articles/network-map.html","author":{"@type":"Person","@id":"https://devmohamedali.github.io/#me","name":"محمد أبوحصان"}}</script>
+</head><body>
+<div class="top"><a class="me" href="../">محمد أبوحصان</a><nav aria-label="القائمة"><a href="./">المقالات</a><a href="../hire.html">اعمل معي</a><a class="call" href="https://wa.me/218918326171">راسلني على واتساب</a></nav></div>
+<main><article>
+<header><a class="kind" href="./#network">الشبكات</a><h1>خريطة الشبكة: كيف تعرف ما هو موصول بماذا</h1>
+<p class="lead">خطوات رسم شبكة شركة أو فندق من السويتشات نفسها، مع تجربة على شبكة وهمية فيها 7 أجهزة شبكة و8 شبكات VLAN.</p><p class="meta"><time datetime="2026-12-28">28 ديسمبر 2026</time>، قراءة 3 دقائق</p></header>
+<div class="by"><img src="../../img/me.webp" width="96" height="96" alt="" loading="lazy"><p><b>محمد أبوحصان</b><span>مبرمج ومدير تقنية في طرابلس. يدير سيرفرات لينكس والنسخ الاحتياطي والمراقبة.</span></p></div>
+<div class="text">
+<p>عندما تتوقف الشبكة في مبنى كبير، أول سؤال هو: هذا الجهاز موصول بأي سويتش، وعلى أي منفذ؟ من عنده خريطة صحيحة يجيب في دقيقة. ومن ليس عنده خريطة يتبع الكيبلات بيده.</p>
+<h2>قبل أي فحص: إذن مكتوب</h2>
+<p>لا تفحص شبكة لا تديرها. تحتاج موافقة مكتوبة من صاحبها، وحسابًا للقراءة فقط على الأجهزة. أداة الرسم لا تتجاوز حماية الشبكة، ولا يجب أن تفعل. وافحص ببطء في وقت هادئ، واترك شبكة الدفع حتى يوافق المورد.</p>
+<h2>من أين تأتي المعلومة؟</h2>
+<ul>
+<li><b>الجيران:</b> أجهزة سيسكو تعرّف نفسها لبعضها عبر <bdi>CDP</bdi>، والماركات الأخرى عبر <bdi>LLDP</bdi>. هكذا نعرف أي سويتش موصول بأي سويتش.</li>
+<li><b>جدول العناوين:</b> كل سويتش يعرف أي جهاز على أي منفذ من عنوان <bdi>MAC</bdi>.</li>
+<li><b>الشبكات الفرعية:</b> قائمة <bdi>VLAN</bdi> تبيّن أين تمر شبكة الموظفين والكاميرات والدفع.</li>
+</ul>
+<h2>التجربة</h2>
+<p>هذه تجربة على فندق وهمي داخل جهاز واحد: راوتر وخمسة سويتشات ترد مثل أجهزة سيسكو، وسويتش من ماركة أخرى، و12 جهازًا بين كاشير وتلفون وتلفزيون وكاميرات. لا يوجد فيها جهاز سيسكو حقيقي ولا شبكة شركة. الأداة هي <a href="https://github.com/scanopy/scanopy">Scanopy</a>، وهي مفتوحة المصدر.</p>
+<figure class="fig"><a href="../../img/articles/network-map-full.webp"><img src="../../img/articles/network-map-full.webp" width="1610" height="1205" alt="خريطة رسمتها الأداة: السويتشات ومنافذها وشبكات VLAN والأجهزة الموصولة بها" loading="lazy" style="width:100%;height:auto;display:block"></a><figcaption>الخريطة كما رسمتها الأداة. اضغط عليها لتكبيرها.</figcaption></figure>
+<p>النتيجة: 18 رابطًا من 18 طلعت صحيحة، كل واحد على منفذه، في حوالي دقيقة. لكن الأداة لم تعرف أن السويتشات «سويتشات»، وكتبت نوعها «غير معروف». لذلك تبقى مراجعة الخريطة بالعين ضرورية.</p>
+<h2>بعد الرسم</h2>
+<p>قارن الخريطة بالكيبلات الحقيقية في غرفة السيرفرات، وسمّ كل منفذ باسم ما هو موصول به. واحفظها في مكان محمي، لأن خريطة الشبكة تفيد المهاجم أيضًا.</p>
+</div>
+<aside class="cta"><h2>شبكتك بلا خريطة؟</h2><p>أخبرني بنوع المكان وعدد السويتشات، وسأخبرك بما نحتاجه لرسمها.</p>
+<p class="go"><a class="main" href="https://wa.me/218918326171">راسلني على واتساب</a><a href="../hire.html">طرق العمل معي</a></p></aside>
+</article>
+</main>
+<footer><p>محمد أبوحصان، مبرمج ومدير تقنية في طرابلس.</p>
+<p class="tm">Cisco علامة تجارية لشركة Cisco Systems. هذه المقالة شخصية ولا تمثل الشركة.</p></footer>
+</body></html>
