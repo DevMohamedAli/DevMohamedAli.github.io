@@ -15,18 +15,18 @@
 <style>
 @font-face{font-family:Bric;src:url(../fonts/bricolage.woff2) format("woff2");font-weight:300 800;font-display:swap}
 @font-face{font-family:Slip;src:url(../fonts/dmmono.woff2) format("woff2");font-display:swap}
-@font-face{font-family:PlexAr;src:url(../fonts/plexar6.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:PlexAr;src:url(../fonts/plexar4.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Cairo;src:url(../fonts/cairo7.woff2) format("woff2");font-weight:600 800;font-display:swap}
+@font-face{font-family:Cairo;src:url(../fonts/cairo4.woff2) format("woff2");font-weight:400;font-display:swap}
 :root{--bg:#0c1838;--ink:#e9f0ff;--soft:#9db0d8;--panel:#152650;--line:#2f4885;--acc:#5fa0ff;--accink:#081129;--sec:#101e44;--foot:#1a4fd0;--footink:#fff;--edge:clamp(1.1rem,4.5vw,4.5rem)}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:5rem}
-body{font:400 1.08rem/1.8 PlexAr,Bric,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+body{font:400 1.08rem/1.8 Cairo,Bric,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
 a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:3px}
 :focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-h1,h2,h3{font-family:PlexAr,sans-serif;font-weight:600;line-height:1.35;letter-spacing:0;text-wrap:balance}
+h1,h2,h3{font-family:Cairo,sans-serif;font-weight:600;line-height:1.35;letter-spacing:0;text-wrap:balance}
 .top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.6rem 2rem;padding:.8rem var(--edge);position:sticky;top:0;z-index:5;background:var(--bg);box-shadow:0 1px 0 var(--line)}
-.top b{font-weight:700;font-size:1.2rem}.top b a{text-decoration:none}.nm{font:600 1.1rem PlexAr,sans-serif;margin-inline-start:.6rem;color:var(--soft)}
+.top b{font-weight:700;font-size:1.2rem}.top b a{text-decoration:none}.nm{font:600 1.1rem Cairo,sans-serif;margin-inline-start:.6rem;color:var(--soft)}
 .top nav{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem 1.4rem}.top nav a{padding:.4rem 0}
 .top .call{background:var(--acc);color:var(--accink);font-weight:700;text-decoration:none;padding:.45rem .95rem;border-radius:.5rem}.top .call:hover{background:var(--ink)}
 .hero{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:2.5rem clamp(2rem,6vw,6rem);align-items:center;padding:clamp(2.5rem,6vw,5.5rem) var(--edge)}
@@ -39,7 +39,7 @@ h1{font-size:clamp(2.4rem,5vw,4.8rem);max-width:12em}
 .price .n small{font-size:.28em;letter-spacing:0;font-weight:600;color:var(--soft);margin-inline-start:.3em}
 .price ul{list-style:none;padding:0;margin-top:1.4rem;display:grid;gap:.55rem}
 .price li{padding-top:.55rem;border-top:1px solid var(--line)}
-.price .x{font:400 .95rem Slip,monospace;color:var(--soft);margin-top:1.2rem}
+.price .x{font:400 .95rem Cairo,sans-serif;color:var(--soft);margin-top:1.2rem}
 section{padding:clamp(3rem,7vw,6rem) var(--edge)}
 section:nth-of-type(even){background:color-mix(in srgb,var(--sec) 82%,transparent)}
 h2{font-size:clamp(2rem,3.8vw,3.4rem);max-width:16em}
@@ -59,7 +59,7 @@ footer h2{max-width:14em}footer p{max-width:38rem;margin-top:1rem;font-size:1.15
 footer .go a{font-weight:700}footer .main{background:var(--footink);color:var(--foot)}footer .main:hover{background:var(--bg);color:var(--ink)}
 @media (max-width:760px){.hero,.rows>div{grid-template-columns:1fr}ol.steps{grid-template-columns:1fr}.top nav .xs{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.price .n small{display:block;margin:.5rem 0 0;font-family:PlexAr,sans-serif;font-size:1.3rem;direction:rtl;text-align:right}
+.price .n small{display:block;margin:.5rem 0 0;font-family:Cairo,sans-serif;font-size:1.3rem;direction:rtl;text-align:right}
 </style><link rel="stylesheet" href="../css/stage.css"></head>
 <body>
 <div class="top"><b><a href="./">محمد أبوحصان</a></b><nav aria-label="القائمة"><a class="xs" href="#what">ما الذي أقدمه</a><a class="xs" href="#promise">الضمانات</a><a href="./">أعمالي</a><a class="call" href="#contact">احجز مكالمة</a><a class="lang" href="../hire.html" lang="en" hreflang="en">English</a></nav></div>

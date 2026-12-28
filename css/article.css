@@ -1,12 +1,12 @@
 /* article.css: reading pages. Same palette and type scale as css/lux.css. */
-@font-face{font-family:PlexAr;src:url(../fonts/plexar4.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:PlexAr;src:url(../fonts/plexar6.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Cairo;src:url(../fonts/cairo4.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Cairo;src:url(../fonts/cairo7.woff2) format("woff2");font-weight:600 800;font-display:swap}
 @font-face{font-family:Bric;src:url(../fonts/bricolage.woff2) format("woff2");font-weight:300 800;font-display:swap}
 :root{--bg:#0F1B1D;--sec:#122225;--panel:#182B2F;--key:#21383C;--line:#2D4448;--ink:#EEE7DB;--soft:#A9B7B3;--acc:#C9A66B;--accink:#1B1408;
   --edge:max(clamp(1.1rem,4.5vw,3rem),calc((100vw - 70rem)/2));--measure:38rem}
 *{box-sizing:border-box;margin:0}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:5rem;background:var(--bg)}
-body{font:400 1.125rem/1.95 PlexAr,Bric,system-ui,sans-serif;color:var(--ink)}
+body{font:400 1.125rem/1.95 Cairo,Bric,system-ui,sans-serif;color:var(--ink)}
 a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--acc);outline-offset:3px}
@@ -75,9 +75,9 @@ h1{font-size:clamp(1.75rem,3.4vw,2.5rem);font-weight:600;line-height:1.35;text-w
 .fig svg{display:block;width:100%;max-width:26rem;height:auto;margin-inline:auto}
 .fig figcaption,.photo figcaption{font-size:.85rem;color:var(--soft);text-align:center;margin-top:.5rem}
 .fig .bx{fill:var(--panel);stroke:var(--line);stroke-width:1.2}.fig .bx.acc{stroke:var(--acc)}.fig .bx.acc2{fill:#3a3322;stroke:var(--acc)}.fig .bx.warn{stroke:#D0573F}
-.fig .t1{fill:var(--ink);font:600 15px PlexAr,sans-serif;text-anchor:middle;dominant-baseline:middle}
-.fig .t2{fill:var(--soft);font:400 12.5px PlexAr,sans-serif;text-anchor:middle;dominant-baseline:middle}
-.fig .t3{fill:var(--soft);font:400 11px PlexAr,sans-serif;text-anchor:middle}
+.fig .t1{fill:var(--ink);font:600 15px Cairo,sans-serif;text-anchor:middle;dominant-baseline:middle}
+.fig .t2{fill:var(--soft);font:400 12.5px Cairo,sans-serif;text-anchor:middle;dominant-baseline:middle}
+.fig .t3{fill:var(--soft);font:400 11px Cairo,sans-serif;text-anchor:middle}
 .fig .end{text-anchor:start}.fig .on{fill:var(--accink);font-weight:600}
 .fig .ar{stroke:var(--acc);stroke-width:1.6;fill:none}.fig .ahd{fill:var(--acc)}.fig .ln{stroke:var(--line);stroke-width:1.4;fill:none}
 .fig .lane{fill:#0c1618}.fig .bk{fill:var(--acc)}.fig .pad{fill:#6f8a85}.fig .late{fill:#D0573F}
